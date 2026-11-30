@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Constance · Photographe &amp; vidéaste à Versailles</title>
+<meta name="description" content="Studio Constance, photographe et vidéaste à Versailles. Photos, vidéos et contenus réseaux pour les marques et les entreprises, à Paris et en Île-de-France.">
+<meta property="og:title" content="Studio Constance · Photographe &amp; vidéaste à Versailles">
+<meta property="og:description" content="Photos, vidéos et contenus réseaux pour les marques et les entreprises, à Versailles, Paris et en Île-de-France.">
+<meta property="og:image" content="img/photo/constance-09.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Raleway:wght@500;600;700&family=Inter:wght@400;500&display=swap">
+<style>
+/* Layout : l'esprit du site actuel, en plus aéré. Fond blanc chaud, grands titres Playfair centrés,
+   sous-titres Raleway, photos aux angles arrondis, boutons pilule, bandes beige et brun très foncé.
+   Identité unique assumée : un seul thème, couleurs toutes explicites. */
+:root {
+  color-scheme: light;
+  --blanc: #FDFCFA;
+  --beige: #EFEBE3;
+  --beige-fonce: #E2DCD0;
+  --brun: #252220;
+  --encre: #1F1A17;
+  --gris: #6B635C;
+  --gris-clair: #B9B0A6;
+  --sur-brun: #CFC7BD;
+  --filet: rgba(31, 26, 23, .12);
+  --filet-clair: rgba(253, 252, 250, .16);
+
+  --f-titre: "Playfair Display", Georgia, "Times New Roman", serif;
+  --f-sous: "Raleway", "Helvetica Neue", Arial, sans-serif;
+  --f-texte: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  --r-photo: 18px;
+  --wrap: 1200px;
+  --section: clamp(80px, 11vw, 150px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--blanc); color: var(--encre);
+  font-family: var(--f-texte); font-size: 16px; line-height: 1.65; letter-spacing: -.01em;
+  -webkit-font-smoothing: antialiased;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--blanc); }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--encre); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+.wrap {
+  width: 100%; max-width: var(--wrap); margin-inline: auto;
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+}
+@media (min-width: 800px) {
+  .wrap { padding-left: max(48px, env(safe-area-inset-left, 0px)); padding-right: max(48px, env(safe-area-inset-right, 0px)); }
+}
+.narrow { max-width: 820px; }
+.section { padding-block: var(--section); }
+.beige { background: var(--beige); }
+.brun { background: var(--brun); color: var(--blanc); }
+.brun .muted, .brun .lead { color: var(--sur-brun); }
+
+/* ---------- Typo ---------- */
+.titre, .t1, .t2 { font-family: var(--f-titre); font-weight: 400; letter-spacing: -.015em; margin: 0; text-wrap: balance; }
+.titre { font-size: clamp(2.6rem, 6.2vw, 5rem); line-height: 1.08; }
+.t1 { font-size: clamp(2.2rem, 4.6vw, 3.6rem); line-height: 1.1; }
+.t2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.15; }
+.titre em, .t1 em, .t2 em { font-style: italic; }
+.st { font-family: var(--f-sous); font-weight: 600; font-size: 1.2rem; letter-spacing: -.01em; line-height: 1.25; margin: 0; }
+.surtitre { font-family: var(--f-sous); font-weight: 600; font-size: .74rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gris); margin: 0; }
+.brun .surtitre { color: var(--sur-brun); }
+.lead { font-size: clamp(1.05rem, 1.4vw, 1.18rem); line-height: 1.7; color: var(--gris); margin: 0; max-width: 40rem; }
+.muted { color: var(--gris); }
+.center { text-align: center; }
+.center .lead { margin-inline: auto; }
+.prose p { margin: 0 0 1.1em; }
+.prose p:last-child { margin-bottom: 0; }
+.head { display: grid; gap: 18px; margin-bottom: clamp(44px, 6vw, 72px); }
+.head.center { justify-items: center; }
+
+/* ---------- Boutons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .6em;
+  font-family: var(--f-texte); font-weight: 500; font-size: .95rem; text-decoration: none; letter-spacing: -.01em;
+  padding: .95em 1.7em; border-radius: 999px; border: 1px solid var(--encre); cursor: pointer;
+  background: var(--encre); color: var(--blanc); transition: background-color .25s ease, color .25s ease, transform .25s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn.ghost { background: transparent; color: var(--encre); }
+.btn.ghost:hover { background: var(--encre); color: var(--blanc); }
+.btn.clair { background: var(--blanc); color: var(--encre); border-color: var(--blanc); }
+.btn.clair-ghost { background: transparent; color: var(--blanc); border-color: rgba(253,252,250,.6); }
+.btn.clair-ghost:hover { background: var(--blanc); color: var(--encre); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.center .actions, .actions.center { justify-content: center; }
+.lien { font-weight: 500; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; background: none; border-top: 0; border-left: 0; border-right: 0; font: inherit; font-weight: 500; color: inherit; cursor: pointer; }
+.lien:hover { opacity: .65; }
+.fleche { display: inline-block; transition: transform .25s ease; }
+a:hover .fleche, button:hover .fleche { transform: translateX(4px); }
+
+/* ---------- En-tête ---------- */
+.site-header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: rgba(253, 252, 250, .92); backdrop-filter: blur(10px); transition: box-shadow .3s ease; }
+.site-header.scrolled { box-shadow: 0 1px 0 var(--filet); }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 18px; }
+.brand { color: var(--encre); line-height: 0; }
+.brand svg { width: clamp(150px, 15vw, 190px); height: auto; }
+.nav { display: none; gap: clamp(20px, 2.4vw, 36px); align-items: center; }
+.nav a { text-decoration: none; font-size: .95rem; position: relative; }
+.nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .3s ease; }
+.nav a:hover::after, .nav a[aria-current="page"]::after { transform: scaleX(1); }
+.header-cta { display: none; padding: .7em 1.3em; font-size: .88rem; }
+.burger { display: inline-flex; background: none; border: 1px solid var(--encre); border-radius: 999px; padding: 9px 18px; font: 500 .88rem/1 var(--f-texte); color: var(--encre); cursor: pointer; }
+@media (min-width: 1000px) { .nav, .header-cta { display: flex; } .burger { display: none; } }
+.mobile-menu { background: var(--blanc); border-top: 1px solid var(--filet); }
+.mobile-menu .wrap { display: grid; padding-block: 8px 28px; }
+.mobile-menu a:not(.btn) { text-decoration: none; font-family: var(--f-titre); font-size: 1.9rem; padding-block: 10px; }
+.mobile-menu .btn { margin-top: 18px; }
+
+/* ---------- Photos ---------- */
+.photo { position: relative; overflow: hidden; border-radius: var(--r-photo); background: var(--beige); margin: 0; max-width: 100%; }
+.photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.zoom:hover .photo img, .photo.zoom:hover img { transform: scale(1.04); }
+.r-45 { aspect-ratio: 4 / 5; } .r-23 { aspect-ratio: 2 / 3; } .r-32 { aspect-ratio: 3 / 2; } .r-169 { aspect-ratio: 16 / 9; } .r-11 { aspect-ratio: 1; } .r-34 { aspect-ratio: 3 / 4; }
+
+/* ---------- Hero accueil ---------- */
+.hero { padding-block: clamp(56px, 8vw, 110px) 0; }
+.hero .inner { display: grid; gap: 26px; justify-items: center; text-align: center; }
+.hero-media { margin-top: clamp(48px, 6vw, 80px); display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 800px) { .hero-media { grid-template-columns: .9fr 2.2fr .9fr; align-items: end; } }
+.hero-media .side { display: none; }
+@media (min-width: 800px) { .hero-media .side { display: block; } .hero-media .side:first-child { margin-bottom: 56px; } .hero-media .side:last-child { margin-bottom: 110px; } }
+.petit-plus { font-size: .85rem; color: var(--gris); margin: 0; }
+
+/* ---------- Logos ---------- */
+.logos { padding-block: clamp(56px, 7vw, 88px); }
+.logos .surtitre { text-align: center; margin-bottom: 36px; }
+.marquee { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.marquee-track { display: flex; width: max-content; animation: defile 45s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.logo-set { display: flex; align-items: center; gap: clamp(44px, 6vw, 80px); padding-right: clamp(44px, 6vw, 80px); }
+.logo-set img { height: 54px; width: auto; max-width: 150px; object-fit: contain; mix-blend-mode: multiply; filter: grayscale(1); opacity: .78; transition: opacity .3s ease; }
+.logo-set img:hover { opacity: 1; }
+.logo-set img.large { height: 40px; } .logo-set img.fin { height: 28px; } .logo-set img.haut { height: 70px; }
+@keyframes defile { to { transform: translateX(-50%); } }
+
+/* ---------- Deux colonnes ---------- */
+.split { display: grid; gap: clamp(40px, 6vw, 96px); align-items: center; }
+@media (min-width: 900px) { .split { grid-template-columns: 1fr 1fr; } .split.media-small { grid-template-columns: 5fr 6fr; } .split.reverse > :first-child { order: 2; } }
+.split > * { min-width: 0; }
+.text-col { display: grid; gap: 24px; align-content: center; }
+.objectifs { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.objectifs li { padding: 14px 0 14px 26px; border-bottom: 1px solid var(--filet); position: relative; font-family: var(--f-sous); font-weight: 600; font-size: 1.05rem; }
+.objectifs li:first-child { border-top: 1px solid var(--filet); }
+.objectifs li::before { content: ""; position: absolute; left: 2px; top: 50%; width: 7px; height: 7px; border-radius: 50%; background: var(--encre); transform: translateY(-50%); }
+
+/* ---------- Compteurs ---------- */
+.chiffres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px 24px; }
+@media (min-width: 900px) { .chiffres { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.chiffre { display: grid; gap: 10px; justify-items: center; text-align: center; }
+.chiffre .n { font-family: var(--f-titre); font-size: clamp(3rem, 6.5vw, 5.2rem); line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums lining-nums; white-space: nowrap; }
+.chiffre .n small { font-size: .55em; vertical-align: .55em; margin-left: 2px; }
+.chiffre .pre { font-family: var(--f-sous); font-weight: 600; font-size: .74rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gris); }
+.chiffre p { margin: 0; color: var(--gris); font-size: .95rem; max-width: 15rem; }
+.brun .chiffre .pre, .brun .chiffre p { color: var(--sur-brun); }
+
+/* ---------- Carrousel ---------- */
+.carousel-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 44px; }
+.arrows { display: flex; gap: 10px; }
+.arrow { width: 52px; height: 52px; border-radius: 50%; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; font-size: 1.1rem; display: grid; place-items: center; transition: background-color .25s ease, color .25s ease; }
+.brun .arrow:hover { background: var(--blanc); color: var(--brun); }
+.arrow:hover { background: var(--encre); color: var(--blanc); }
+.track { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; }
+.track::-webkit-scrollbar { display: none; }
+.card { flex: 0 0 min(82%, 340px); scroll-snap-align: start; display: grid; gap: 14px; align-content: start; }
+.card .st { color: inherit; }
+.card p { margin: 0; color: var(--sur-brun); font-size: .95rem; }
+
+/* ---------- Raisons ---------- */
+.raisons { display: grid; gap: 44px 72px; }
+@media (min-width: 800px) { .raisons { grid-template-columns: 1fr 1fr; } }
+.raison { display: grid; gap: 12px; align-content: start; }
+.raison .num { font-family: var(--f-titre); font-style: italic; font-size: 1.6rem; color: var(--gris-clair); line-height: 1; }
+.raison p { margin: 0; color: var(--gris); }
+
+/* ---------- Offres (aperçu) ---------- */
+.offres { display: grid; gap: 40px 22px; }
+@media (min-width: 700px) { .offres { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .offres { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.offre { display: grid; gap: 14px; align-content: start; text-decoration: none; color: inherit; background: none; border: 0; padding: 0; text-align: left; font: inherit; cursor: pointer; }
+.offre .type { font-family: var(--f-sous); font-weight: 600; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gris); margin-top: 6px; }
+.offre h3 { font-family: var(--f-titre); font-weight: 400; font-size: 1.9rem; margin: 0; line-height: 1.1; }
+.offre p { margin: 0; color: var(--gris); font-size: .95rem; }
+.offre .lien { justify-self: start; font-size: .92rem; }
+
+/* ---------- Étapes ---------- */
+.etapes { list-style: none; margin: 0; padding: 0; display: grid; gap: 40px 32px; counter-reset: e; }
+@media (min-width: 900px) { .etapes { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.etape { display: grid; gap: 12px; align-content: start; padding-top: 22px; border-top: 1px solid var(--filet); }
+.etape .num { font-family: var(--f-titre); font-size: 2.6rem; line-height: 1; }
+.etape p { margin: 0; color: var(--gris); font-size: .95rem; }
+.etapes.long { grid-template-columns: 1fr; gap: 0; }
+.etapes.long .etape { grid-template-columns: 1fr; padding-block: 30px; }
+@media (min-width: 800px) { .etapes.long .etape { grid-template-columns: 120px 1fr; column-gap: 32px; } .etapes.long .etape > div { display: grid; gap: 10px; } }
+.etapes.long .etape:last-child { border-bottom: 1px solid var(--filet); }
+
+/* ---------- Galerie ---------- */
+.galerie { columns: 2; column-gap: 14px; }
+@media (min-width: 900px) { .galerie { columns: 3; column-gap: 18px; } }
+.galerie .photo { break-inside: avoid; margin-bottom: 14px; }
+@media (min-width: 900px) { .galerie .photo { margin-bottom: 18px; } }
+
+/* ---------- Avis ---------- */
+.avis { position: relative; text-align: center; max-width: 900px; margin-inline: auto; }
+.avis-stage { display: grid; }
+.avis-slide { grid-area: 1 / 1; display: grid; gap: 28px; justify-items: center; opacity: 0; visibility: hidden; transition: opacity .6s ease, visibility .6s; }
+.avis-slide.on { opacity: 1; visibility: visible; }
+.avis-slide blockquote { margin: 0; font-family: var(--f-titre); font-size: clamp(1.3rem, 2.4vw, 1.85rem); line-height: 1.45; text-wrap: pretty; }
+.avis-slide cite { font-style: normal; font-family: var(--f-sous); font-weight: 600; font-size: .78rem; letter-spacing: .22em; text-transform: uppercase; }
+.avis-nav { display: flex; justify-content: center; align-items: center; gap: 22px; margin-top: 44px; }
+.dots { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.dot { width: 8px; height: 8px; border-radius: 50%; border: 0; padding: 0; background: var(--gris-clair); cursor: pointer; transition: transform .2s ease, background-color .2s ease; }
+.dot[aria-current="true"] { background: var(--encre); transform: scale(1.3); }
+.quote-mark { font-family: var(--f-titre); font-size: 5rem; line-height: .5; color: var(--gris-clair); height: 34px; }
+
+/* ---------- Instagram ---------- */
+.insta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+@media (min-width: 900px) { .insta { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; } }
+.insta .photo { border-radius: 10px; aspect-ratio: 4 / 5; }
+
+/* ---------- CTA ---------- */
+.cta { text-align: center; }
+.cta .inner { display: grid; gap: 26px; justify-items: center; }
+
+/* ---------- Pages ---------- */
+.page-hero { padding-block: clamp(56px, 8vw, 110px) clamp(56px, 7vw, 96px); }
+.page-hero .inner { display: grid; gap: 24px; justify-items: center; text-align: center; }
+.benefices { display: grid; gap: 32px; }
+@media (min-width: 800px) { .benefices { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.benefice { display: grid; gap: 10px; justify-items: center; text-align: center; padding: 34px 26px; background: var(--beige); border-radius: var(--r-photo); }
+.benefice p { margin: 0; color: var(--gris); font-size: .95rem; }
+
+.pour-toi { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.pour-toi li { padding: 18px 0 18px 30px; border-bottom: 1px solid var(--filet-clair); position: relative; font-size: 1.05rem; }
+.pour-toi li::before { content: "✓"; position: absolute; left: 0; top: 18px; font-size: .95rem; color: var(--sur-brun); }
+
+.expertises { display: grid; gap: 40px 22px; }
+@media (min-width: 700px) { .expertises { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .expertises { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.expertise { display: grid; gap: 14px; align-content: start; }
+.expertise h3 { font-family: var(--f-titre); font-weight: 400; font-style: italic; font-size: 2rem; margin: 6px 0 0; line-height: 1; }
+.expertise p { margin: 0; color: var(--gris); font-size: .95rem; }
+.puces { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+.puces li { position: relative; padding-left: 18px; font-size: .93rem; }
+.puces li::before { content: ""; position: absolute; left: 1px; top: .62em; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+
+.besoin { display: grid; gap: 12px; }
+.besoin button { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; text-align: left; width: 100%; padding: 26px 30px; background: var(--blanc); border: 1px solid transparent; border-radius: var(--r-photo); cursor: pointer; font: inherit; color: var(--encre); transition: border-color .25s ease, transform .25s ease; }
+.besoin button:hover { border-color: var(--encre); transform: translateY(-2px); }
+.besoin q { font-family: var(--f-titre); font-style: italic; font-size: clamp(1.15rem, 2vw, 1.45rem); line-height: 1.35; quotes: "« " " »"; }
+.besoin .to { font-family: var(--f-sous); font-weight: 600; font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; white-space: nowrap; }
+@media (max-width: 600px) { .besoin button { grid-template-columns: 1fr; gap: 10px; padding: 22px; } }
+
+.chapitre { text-align: center; padding-block: clamp(64px, 9vw, 120px) clamp(32px, 4vw, 56px); }
+.chapitre .inner { display: grid; gap: 16px; justify-items: center; }
+
+.formule { display: grid; gap: clamp(32px, 5vw, 72px); padding-block: clamp(48px, 6vw, 80px); border-top: 1px solid var(--filet); scroll-margin-top: 100px; }
+.formule:first-child { border-top: 0; padding-top: 0; }
+@media (min-width: 960px) { .formule { grid-template-columns: 5fr 7fr; align-items: start; } .formule.reverse > .photo { order: 2; } }
+.formule > * { min-width: 0; }
+@media (min-width: 960px) { .formule > .photo { position: sticky; top: 110px; } }
+.formule-body { display: grid; gap: 28px; }
+.formule .type { font-family: var(--f-sous); font-weight: 600; font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gris); margin: 0; }
+.formule .nom { font-family: var(--f-titre); font-weight: 400; font-size: clamp(3rem, 6vw, 4.6rem); line-height: 1; margin: 6px 0 0; letter-spacing: -.02em; }
+.formule .promesse { font-family: var(--f-titre); font-style: italic; font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.4; margin: 0; color: var(--gris); }
+.infos { display: grid; gap: 22px 36px; }
+@media (min-width: 640px) { .infos { grid-template-columns: 1fr 1fr; } }
+.info h4 { margin: 0 0 6px; font-family: var(--f-sous); font-weight: 600; font-size: 1rem; }
+.info p { margin: 0; color: var(--gris); font-size: .95rem; }
+.livrables { background: var(--beige); border-radius: var(--r-photo); padding: 26px 28px; display: grid; gap: 4px; }
+.livrables h4 { margin: 0 0 8px; font-family: var(--f-sous); font-weight: 600; font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gris); }
+.livrables ul { list-style: none; margin: 0; padding: 0; }
+.livrables li { display: flex; align-items: baseline; gap: 16px; padding-block: 11px; border-bottom: 1px solid var(--filet); }
+.livrables li:last-child { border-bottom: 0; }
+.livrables b { font-family: var(--f-titre); font-weight: 400; font-size: 2rem; line-height: 1; min-width: 2.2ch; font-variant-numeric: lining-nums; }
+.livrables .ligne { display: flex; justify-content: space-between; gap: 16px; padding-block: 11px; border-bottom: 1px solid var(--filet); }
+.livrables .ligne:last-child { border-bottom: 0; }
+.livrables .ligne span:last-child { font-weight: 500; }
+.formule-foot { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; justify-content: space-between; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag { font-size: .82rem; padding: 6px 13px; border: 1px solid var(--filet); border-radius: 999px; color: var(--gris); }
+
+.options { display: grid; gap: 14px; }
+@media (min-width: 700px) { .options { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.option { background: var(--beige); border-radius: var(--r-photo); padding: 22px; display: grid; gap: 4px; }
+.option strong { font-family: var(--f-sous); font-weight: 600; }
+.option span { color: var(--gris); font-size: .9rem; }
+
+.table-scroll { overflow-x: auto; }
+.compare { width: 100%; min-width: 700px; border-collapse: collapse; font-size: .95rem; }
+.compare th, .compare td { text-align: left; padding: 18px 18px 18px 0; border-bottom: 1px solid var(--filet); vertical-align: top; }
+.compare thead th { font-family: var(--f-sous); font-weight: 600; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gris); }
+.compare tbody th { font-family: var(--f-titre); font-weight: 400; font-size: 1.4rem; white-space: nowrap; }
+
+.bon { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+@media (min-width: 800px) { .bon { grid-template-columns: 1fr 1fr; } }
+.bon li { background: var(--blanc); border-radius: var(--r-photo); padding: 24px 26px; display: grid; gap: 4px; }
+.bon strong { font-family: var(--f-sous); font-weight: 600; font-size: 1.05rem; }
+.bon span { color: var(--gris); font-size: .95rem; }
+
+.faq { border-top: 1px solid var(--filet); }
+.faq details { border-bottom: 1px solid var(--filet); }
+.faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 24px; align-items: center; padding-block: 22px; font-family: var(--f-sous); font-weight: 600; font-size: 1.08rem; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--filet); display: grid; place-items: center; font-family: var(--f-texte); font-weight: 400; font-size: 1.1rem; transition: transform .3s ease; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { margin: 0 0 24px; color: var(--gris); max-width: 46rem; }
+
+/* À propos */
+.depuis { display: flex; gap: 14px; align-items: baseline; }
+.frise { list-style: none; margin: 0; padding: 0; position: relative; display: grid; gap: 0; }
+.frise::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 1px; background: var(--filet); }
+@media (min-width: 800px) { .frise::before { left: 50%; } }
+.frise li { position: relative; padding: 0 0 44px 40px; display: grid; gap: 6px; }
+.frise li::before { content: ""; position: absolute; left: 2px; top: 8px; width: 11px; height: 11px; border-radius: 50%; background: var(--blanc); border: 1px solid var(--encre); }
+@media (min-width: 800px) {
+  .frise li { width: 50%; padding: 0 56px 52px 0; text-align: right; }
+  .frise li:nth-child(even) { margin-left: 50%; padding: 0 0 52px 56px; text-align: left; }
+  .frise li::before { left: auto; right: -6px; }
+  .frise li:nth-child(even)::before { right: auto; left: -5px; }
+}
+.frise .quand { font-family: var(--f-titre); font-style: italic; font-size: 1.5rem; line-height: 1.1; }
+.frise p { margin: 0; color: var(--gris); font-size: .95rem; }
+.maisons { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 12px; }
+.maisons span { padding: 10px 18px; border: 1px solid var(--filet-clair); border-radius: 999px; font-family: var(--f-titre); font-size: 1.1rem; }
+.mots { font-family: var(--f-titre); font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.2; margin: 0; }
+.mots i { display: inline-block; width: .16em; height: .16em; border-radius: 50%; background: currentColor; margin: 0 .35em; vertical-align: .25em; }
+
+/* Portfolio */
+.filtres { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 18px; }
+.filtre { font: 500 .9rem/1 var(--f-texte); padding: 11px 18px; border-radius: 999px; border: 1px solid var(--filet); background: transparent; color: var(--encre); cursor: pointer; transition: all .2s ease; }
+.filtre:hover { border-color: var(--encre); }
+.filtre[aria-pressed="true"] { background: var(--encre); color: var(--blanc); border-color: var(--encre); }
+.compte { text-align: center; color: var(--gris); margin: 0 0 40px; font-size: .9rem; }
+.projets { display: grid; gap: 44px 20px; }
+@media (min-width: 640px) { .projets { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .projets { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.projet { display: grid; gap: 14px; text-decoration: none; min-width: 0; }
+.projet .photo { aspect-ratio: 4 / 5; }
+.projet .vide { display: grid; place-items: center; text-align: center; padding: 24px; font-family: var(--f-titre); font-size: 1.6rem; color: var(--gris); }
+.projet .meta { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; }
+.projet .nom { font-family: var(--f-sous); font-weight: 600; font-size: 1.05rem; }
+.projet .cat { color: var(--gris); font-size: .85rem; text-align: right; }
+.projet .sous { color: var(--gris); font-size: .9rem; margin-top: -10px; }
+
+/* Contact */
+.contact-grid { display: grid; gap: clamp(44px, 6vw, 88px); align-items: start; }
+@media (min-width: 960px) { .contact-grid { grid-template-columns: 1fr 1.1fr; } }
+.contact-grid > * { min-width: 0; }
+.carte-appel { background: var(--brun); color: var(--blanc); border-radius: var(--r-photo); padding: clamp(28px, 4vw, 44px); display: grid; gap: 18px; }
+.carte-appel p { margin: 0; color: var(--sur-brun); }
+.coords { list-style: none; margin: 0; padding: 0; }
+.coords li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; padding-block: 16px; border-bottom: 1px solid var(--filet); }
+.coords .k { color: var(--gris); font-size: .9rem; }
+.coords .v { display: flex; align-items: center; gap: 12px; font-weight: 500; text-decoration: none; }
+.copier { font: 500 .78rem/1 var(--f-texte); padding: 8px 12px; border-radius: 999px; border: 1px solid var(--filet); background: transparent; color: var(--encre); cursor: pointer; }
+.copier:hover { border-color: var(--encre); }
+form.brief { display: grid; gap: 20px; background: var(--beige); border-radius: var(--r-photo); padding: clamp(24px, 4vw, 44px); }
+.row2 { display: grid; gap: 20px; }
+@media (min-width: 640px) { .row2 { grid-template-columns: 1fr 1fr; } }
+.ctl { display: grid; gap: 8px; min-width: 0; }
+.ctl label, .ctl legend { font-size: .85rem; font-weight: 500; padding: 0; }
+.ctl input, .ctl select, .ctl textarea { font: 400 1rem/1.4 var(--f-texte); color: var(--encre); background: var(--blanc); border: 1px solid transparent; border-radius: 12px; padding: 13px 15px; width: 100%; }
+.ctl textarea { min-height: 140px; resize: vertical; }
+.ctl input:focus, .ctl select:focus, .ctl textarea:focus { outline: none; border-color: var(--encre); }
+.ctl [aria-invalid="true"] { border-color: #9A3B2A; }
+fieldset.ctl { border: 0; margin: 0; padding: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips label { position: relative; }
+.chips input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.chips span { display: inline-block; padding: 10px 16px; border-radius: 999px; background: var(--blanc); cursor: pointer; font-size: .9rem; border: 1px solid transparent; }
+.chips input:checked + span { background: var(--encre); color: var(--blanc); }
+.chips input:focus-visible + span { outline: 2px solid var(--encre); outline-offset: 2px; }
+.note { font-size: .85rem; color: var(--gris); margin: 0; }
+.ok { background: var(--blanc); border-radius: 12px; padding: 18px 20px; }
+.legal h2 { font-family: var(--f-sous); font-weight: 600; font-size: 1.3rem; margin: 44px 0 12px; }
+.legal h3 { font-family: var(--f-sous); font-weight: 600; font-size: 1.05rem; margin: 24px 0 6px; }
+.legal p { color: var(--gris); }
+
+/* Pied de page */
+.site-footer { background: var(--brun); color: var(--blanc); }
+.footer-top { display: grid; gap: 44px; padding-block: clamp(64px, 8vw, 100px) 48px; }
+@media (min-width: 900px) { .footer-top { grid-template-columns: 1.5fr 1fr 1fr 1fr; } }
+.footer-top .logo svg { width: min(240px, 70vw); height: auto; color: var(--blanc); }
+.footer-top p { color: var(--sur-brun); margin: 18px 0 22px; max-width: 22rem; }
+.footer-top h4 { margin: 0 0 16px; font-family: var(--f-sous); font-weight: 600; font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--sur-brun); }
+.footer-top ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.footer-top a, .footer-top .lien-plat { text-decoration: none; color: var(--blanc); background: none; border: 0; padding: 0; font: inherit; cursor: pointer; text-align: left; }
+.footer-top a:hover, .footer-top .lien-plat:hover { opacity: .65; }
+.footer-bas { border-top: 1px solid var(--filet-clair); }
+.footer-bas .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding-block: 22px; color: var(--sur-brun); font-size: .85rem; }
+.footer-bas a { color: var(--sur-brun); }
+
+
+/* Vidéos en boucle */
+.photo.video video { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; display: block; }
+.badge { position: absolute; left: 14px; bottom: 14px; display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px; border-radius: 999px; background: rgba(253, 252, 250, .9); color: var(--encre); font-size: .78rem; font-weight: 500; backdrop-filter: blur(6px); }
+.badge .rec { width: 7px; height: 7px; border-radius: 50%; background: #B4432F; animation: rec 1.6s ease-in-out infinite; }
+@keyframes rec { 50% { opacity: .25; } }
+
+/* Apparitions au défilement (activées par le script seulement) */
+.js .reveal.attend { opacity: 0; transform: translateY(26px); }
+.reveal { transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+[data-view] { animation: arrive .5s ease both; }
+@keyframes arrive { from { opacity: .5; } to { opacity: 1; } }
+</style>
+
+<style>body{margin:0}</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sc-mono" viewBox="0 0 350.7 240.0"><g transform="translate(20.80 19.81) scale(0.46773)"><path fill="currentColor" d="M217.87 424.79 C219.87 423.57 223.60 421.30 226.17 419.74 C262.67 397.52 282.57 371.63 290.19 336.43 C291.30 331.28 292.66 322.13 292.67 319.73 C292.68 318.69 292.88 316.41 293.12 314.67 C293.43 312.38 293.49 309.88 293.31 305.67 C293.02 298.96 292.39 289.74 292.17 289.00 C292.08 288.72 291.87 287.53 291.70 286.33 C287.46 256.90 275.95 235.43 253.83 215.71 C246.48 209.15 239.33 203.97 230.00 198.42 C225.53 195.76 210.54 188.11 206.79 186.57 C205.71 186.13 201.98 184.41 198.50 182.75 C189.05 178.26 181.67 174.80 176.93 172.65 C174.60 171.59 170.47 169.67 167.76 168.38 C156.39 162.98 148.99 159.54 146.33 158.41 C139.85 155.64 120.12 145.54 114.33 142.02 C86.97 125.37 72.66 109.12 68.25 89.67 C67.01 84.21 67.18 73.35 68.61 67.09 C71.63 53.86 78.58 41.33 92.79 23.53 C99.79 14.76 99.25 14.48 83.97 18.84 C68.53 23.26 51.87 31.63 39.50 41.18 C35.67 44.13 26.12 53.65 23.28 57.33 C13.11 70.54 7.32 84.63 3.38 105.83 C1.74 114.62 1.56 115.98 0.62 126.67 C0.21 131.36 0.43 143.69 1.00 147.83 C2.10 155.78 2.48 158.16 3.19 161.50 C5.14 170.58 7.11 176.27 11.16 184.50 C24.32 211.25 47.73 229.14 99.72 252.18 C101.49 252.96 105.01 254.58 107.55 255.78 C120.81 262.03 124.78 263.88 127.73 265.18 C129.51 265.97 134.08 268.11 137.90 269.94 C141.71 271.76 147.01 274.27 149.67 275.51 C156.40 278.64 174.28 287.66 177.50 289.54 C195.71 300.19 205.20 307.31 214.34 317.17 C228.07 331.97 234.16 350.18 231.68 369.00 C229.91 382.44 223.97 401.12 217.15 414.71 C214.90 419.18 212.33 425.31 212.33 426.21 C212.33 427.61 213.90 427.21 217.87 424.79 Z   M494.33 424.67 C495.73 423.27 495.05 421.82 489.20 413.67 C480.37 401.37 472.51 386.55 467.00 371.83 C457.11 345.41 450.28 317.45 447.67 292.67 C447.46 290.74 446.64 283.54 445.83 276.67 C442.24 246.13 441.66 238.55 441.67 222.38 C441.68 215.66 441.83 208.29 442.01 206.00 C442.19 203.71 442.48 196.81 442.66 190.67 C443.43 163.81 444.68 149.85 448.19 128.57 C456.41 78.81 469.08 42.35 488.55 12.41 C492.66 6.11 493.39 3.97 492.05 2.31 C490.53 0.44 486.06 1.20 473.43 5.47 C438.93 17.15 409.55 37.80 386.13 66.83 C360.64 98.44 345.04 135.84 339.49 178.67 C337.54 193.72 336.66 219.35 337.65 232.42 C341.44 282.80 359.02 329.13 387.03 362.54 C413.66 394.31 444.28 413.84 483.17 423.85 C489.80 425.56 493.19 425.81 494.33 424.67 Z  M-0.5 342 a52.5 52.5 0 1 0 105.0 0 a52.5 52.5 0 1 0 -105.0 0Z M557.5 83.5 a52.5 52.5 0 1 0 105.0 0 a52.5 52.5 0 1 0 -105.0 0Z"></path></g></symbol><symbol id="sc-nom" viewBox="0 0 789.4 123.4"><g transform="translate(24.00 70.08) scale(0.64000)"><path fill="currentColor" d="M34.06669921875 0.9Q20.53333740234375 0.9 12.449984741210939 -5.333334350585938Q4.3666320800781255 -11.566668701171876 2.99996337890625 -23.0H15.533435058593751Q16.36676025390625 -16.366717529296874 21.366754150390626 -12.733401489257812Q26.366748046875003 -9.100085449218751 34.500048828125 -9.100085449218751Q41.233349609375004 -9.100085449218751 44.783337402343754 -11.55007019042969Q48.333325195312504 -14.000054931640626 48.333325195312504 -18.366680908203126Q48.333325195312504 -22.333319091796877 46.100006103515625 -24.733303833007817Q43.86668701171875 -27.133288574218753 38.70003662109375 -28.633276367187502L25.733343505859377 -32.499932861328126Q15.79998779296875 -35.4999267578125 11.166647338867188 -40.383270263671875Q6.533306884765626 -45.266613769531254 6.533306884765626 -52.6666259765625Q6.533306884765626 -58.93330688476563 9.733316040039064 -63.516650390625Q12.9333251953125 -68.09999389648438 18.7666748046875 -70.5999969482422Q24.600024414062503 -73.10000000000001 32.400048828125 -73.10000000000001Q44.40008544921875 -73.10000000000001 51.5667724609375 -67.24999389648438Q58.73345947265625 -61.39998779296875 59.73345947265625 -51.400000000000006H47.199987792968756Q46.09999389648438 -57.43328857421875 42.18333129882812 -60.2666015625Q38.266668701171874 -63.09991455078125 31.733367919921875 -63.09991455078125Q25.866741943359376 -63.09991455078125 22.46676025390625 -60.79993286132813Q19.066778564453127 -58.499951171875004 19.066778564453127 -54.46665649414063Q19.066778564453127 -51.23336181640625 21.1334228515625 -48.90003967285156Q23.200067138671876 -46.56671752929688 28.7667236328125 -44.900061035156256L42.00006713867188 -40.93341064453125Q51.86677856445313 -38.03341064453125 56.36678771972657 -33.01674194335938Q60.866796875000006 -28.0000732421875 60.866796875000006 -20.333404541015625Q60.866796875000006 -10.133367919921875 53.81676940917969 -4.6166839599609375Q46.76674194335938 0.9 34.06669921875 0.9ZM97.299951171875 0.0V-61.73323974609375H73.3999755859375V-72.0H134.2000732421875V-61.73323974609375H110.30009765624999V0.0ZM180.49998779296874 1.0Q165.89993896484373 1.0 158.38326416015622 -7.283343505859375Q150.86658935546873 -15.56668701171875 150.86658935546873 -31.133392333984375V-72.0H163.86673583984373V-29.20001220703125Q163.86673583984373 -19.3333740234375 168.26671752929684 -14.46673583984375Q172.66669921874998 -9.60009765625 180.5666564941406 -9.60009765625Q188.53327636718748 -9.60009765625 192.93325805664062 -14.450070190429688Q197.33323974609374 -19.300042724609376 197.33323974609374 -29.133343505859376V-72.0H210.33338623046873V-30.966723632812503Q210.33338623046873 -15.56668701171875 202.76671142578124 -7.283343505859375Q195.20003662109372 1.0 180.49998779296874 1.0ZM238.90001831054687 0.0V-10.40009765625H257.46666259765624Q265.6666381835937 -10.40009765625 271.466616821289 -13.716754150390626Q277.26659545898434 -17.03341064453125 280.33324890136714 -22.900054931640625Q283.39990234375 -28.766699218750002 283.39990234375 -36.4Q283.39990234375 -43.933300781250004 280.3665832519531 -49.599945068359375Q277.3332641601562 -55.26658935546875 271.54995117187497 -58.43324584960938Q265.7666381835937 -61.59990234375 257.46666259765624 -61.59990234375H239.1000244140625V-72.0H257.46666259765624Q269.3000122070312 -72.0 278.10002441406243 -67.61666870117188Q286.9000366210937 -63.23333740234375 291.75004272460933 -55.18333740234375Q296.60004882812495 -47.133337402343756 296.60004882812495 -36.2Q296.60004882812495 -25.26666259765625 291.7000427246094 -17.11666259765625Q286.80003662109374 -8.966662597656251 278.0500244140625 -4.4833312988281255Q269.3000122070312 0.0 257.5666625976562 0.0ZM230.9999267578125 0.0V-72.0H244.00007324218748V0.0ZM315.49992675781243 0.0V-72.0H328.50007324218745V0.0ZM383.4000122070312 1.0Q375.5666687011718 1.0 368.98332519531243 -1.7166656494140624Q362.39998168945306 -4.433331298828125 357.5666412353515 -9.41666259765625Q352.7333007812499 -14.399993896484375 350.04996337890617 -21.23332824707031Q347.36662597656243 -28.06666259765625 347.36662597656243 -36.300000000000004Q347.36662597656243 -47.200006103515626 351.96663208007806 -55.466671752929685Q356.5666381835937 -63.73333740234375 364.7166503906249 -68.36666870117188Q372.86666259765616 -73.0 383.30001220703116 -73.0Q393.9333618164062 -73.0 402.05003967285154 -68.36666870117188Q410.1667175292968 -63.73333740234375 414.80005798339835 -55.43333740234375Q419.43339843749993 -47.133337402343756 419.43339843749993 -36.2Q419.43339843749993 -28.033331298828127 416.7500610351562 -21.199996948242188Q414.06672363281245 -14.366662597656251 409.2333831787109 -9.399996948242189Q404.4000427246093 -4.433331298828125 397.8000335693359 -1.7166656494140624Q391.20002441406245 1.0 383.4000122070312 1.0ZM383.30001220703116 -9.60009765625Q390.06665039062494 -9.60009765625 395.21662902832026 -13.016751098632813Q400.36660766601557 -16.433404541015626 403.29992980957024 -22.466714477539064Q406.2332519531249 -28.5000244140625 406.2332519531249 -36.4Q406.2332519531249 -44.1999755859375 403.3499298095702 -50.066619873046875Q400.46660766601553 -55.933264160156256 395.3166290283202 -59.16658325195313Q390.1666503906249 -62.39990234375 383.30001220703116 -62.39990234375Q376.50004272460933 -62.39990234375 371.36672973632807 -59.16658325195313Q366.2334167480468 -55.933264160156256 363.4000946044921 -50.11661987304688Q360.56677246093744 -44.2999755859375 360.56677246093744 -36.4Q360.56677246093744 -28.4000244140625 363.45009460449216 -22.383380126953128Q366.33341674804683 -16.366735839843752 371.46672973632803 -12.983416748046876Q376.6000427246093 -9.60009765625 383.30001220703116 -9.60009765625ZM499.49999999999994 1.0Q491.8333251953124 1.0 485.34998474121085 -1.75Q478.8666442871093 -4.5 474.09997253417964 -9.483334350585938Q469.33330078124993 -14.466668701171876 466.6999633789062 -21.28333740234375Q464.0666259765624 -28.100006103515625 464.0666259765624 -36.200006103515626Q464.0666259765624 -44.30000610351563 466.66662902832024 -51.01667175292969Q469.26663208007807 -57.73333740234375 474.01663818359367 -62.68333740234375Q478.7666442871093 -67.63333740234376 485.2499847412108 -70.31666870117188Q491.73332519531243 -73.0 499.4666687011718 -73.0Q508.10001831054683 -73.0 515.0166992187499 -69.5999969482422Q521.933380126953 -66.19999389648437 526.3500549316404 -60.033322143554685Q530.766729736328 -53.866650390625004 531.766729736328 -45.5999755859375H519.0332580566405Q517.7665893554687 -53.699951171875 512.4832733154296 -58.0499267578125Q507.19995727539055 -62.39990234375 499.5666687011718 -62.39990234375Q492.9333679199218 -62.39990234375 487.90005798339837 -59.21658630371094Q482.86674804687493 -56.03327026367188 480.0667602539062 -50.18329467773438Q477.26677246093743 -44.33331909179688 477.26677246093743 -36.266674804687504Q477.26677246093743 -28.13336181640625 480.10009460449214 -22.150048828125Q482.9334167480468 -16.16673583984375 488.00006103515614 -12.883416748046875Q493.06670532226553 -9.60009765625 499.66667480468743 -9.60009765625Q507.0999511718749 -9.60009765625 512.4165985107421 -13.933404541015625Q517.7332458496093 -18.26671142578125 519.0999206542967 -26.333355712890626H531.966729736328Q530.7667236328124 -18.066680908203125 526.3167144775389 -11.900009155273438Q521.8667053222655 -5.73333740234375 514.9833587646483 -2.366668701171875Q508.10001220703117 1.0 499.49999999999994 1.0ZM583.6000122070311 1.0Q575.7666687011717 1.0 569.1833251953124 -1.7166656494140624Q562.599981689453 -4.433331298828125 557.7666412353515 -9.41666259765625Q552.9333007812498 -14.399993896484375 550.2499633789062 -21.23332824707031Q547.5666259765624 -28.06666259765625 547.5666259765624 -36.300000000000004Q547.5666259765624 -47.200006103515626 552.166632080078 -55.466671752929685Q556.7666381835936 -63.73333740234375 564.9166503906249 -68.36666870117188Q573.0666625976561 -73.0 583.5000122070311 -73.0Q594.1333618164061 -73.0 602.2500396728515 -68.36666870117188Q610.3667175292967 -63.73333740234375 615.0000579833983 -55.43333740234375Q619.6333984374999 -47.133337402343756 619.6333984374999 -36.2Q619.6333984374999 -28.033331298828127 616.9500610351561 -21.199996948242188Q614.2667236328124 -14.366662597656251 609.4333831787108 -9.399996948242189Q604.6000427246092 -4.433331298828125 598.0000335693358 -1.7166656494140624Q591.4000244140624 1.0 583.6000122070311 1.0ZM583.5000122070311 -9.60009765625Q590.2666503906248 -9.60009765625 595.4166290283201 -13.016751098632813Q600.5666076660154 -16.433404541015626 603.4999298095702 -22.466714477539064Q606.4332519531249 -28.5000244140625 606.4332519531249 -36.4Q606.4332519531249 -44.1999755859375 603.5499298095701 -50.066619873046875Q600.6666076660155 -55.933264160156256 595.5166290283202 -59.16658325195313Q590.3666503906248 -62.39990234375 583.5000122070311 -62.39990234375Q576.7000427246093 -62.39990234375 571.5667297363279 -59.16658325195313Q566.4334167480467 -55.933264160156256 563.600094604492 -50.11661987304688Q560.7667724609373 -44.2999755859375 560.7667724609373 -36.4Q560.7667724609373 -28.4000244140625 563.6500946044921 -22.383380126953128Q566.5334167480468 -16.366735839843752 571.6667297363281 -12.983416748046876Q576.8000427246093 -9.60009765625 583.5000122070311 -9.60009765625ZM638.4999267578123 0.0V-72.0H654.6001586914061L689.6999694824217 -9.39993896484375L686.0332275390623 -8.533251953125001V-72.0H698.6333740234373V0.0H682.5331420898436L647.433331298828 -62.60006103515625L651.1000732421874 -63.466748046875004V0.0ZM747.8666992187499 0.9Q734.3333374023435 0.9 726.2499847412107 -5.333334350585938Q718.166632080078 -11.566668701171876 716.7999633789061 -23.0H729.3334350585936Q730.1667602539061 -16.366717529296874 735.1667541503905 -12.733401489257812Q740.1667480468749 -9.100085449218751 748.3000488281249 -9.100085449218751Q755.0333496093748 -9.100085449218751 758.5833374023435 -11.55007019042969Q762.1333251953123 -14.000054931640626 762.1333251953123 -18.366680908203126Q762.1333251953123 -22.333319091796877 759.9000061035155 -24.733303833007817Q757.6666870117186 -27.133288574218753 752.5000366210936 -28.633276367187502L739.5333435058592 -32.499932861328126Q729.5999877929686 -35.4999267578125 724.966647338867 -40.383270263671875Q720.3333068847654 -45.266613769531254 720.3333068847654 -52.6666259765625Q720.3333068847654 -58.93330688476563 723.5333160400389 -63.516650390625Q726.7333251953123 -68.09999389648438 732.5666748046874 -70.5999969482422Q738.4000244140624 -73.10000000000001 746.2000488281249 -73.10000000000001Q758.2000854492186 -73.10000000000001 765.3667724609373 -67.24999389648438Q772.5334594726561 -61.39998779296875 773.5334594726561 -51.400000000000006H760.9999877929686Q759.8999938964843 -57.43328857421875 755.983331298828 -60.2666015625Q752.0666687011717 -63.09991455078125 745.5333679199217 -63.09991455078125Q739.6667419433592 -63.09991455078125 736.2667602539061 -60.79993286132813Q732.8667785644529 -58.499951171875004 732.8667785644529 -54.46665649414063Q732.8667785644529 -51.23336181640625 734.9334228515623 -48.90003967285156Q737.0000671386717 -46.56671752929688 742.5667236328123 -44.900061035156256L755.8000671386717 -40.93341064453125Q765.666778564453 -38.03341064453125 770.1667877197265 -33.01674194335938Q774.6667968749998 -28.0000732421875 774.6667968749998 -20.333404541015625Q774.6667968749998 -10.133367919921875 767.6167694091796 -4.6166839599609375Q760.5667419433593 0.9 747.8666992187499 0.9ZM811.0999511718749 0.0V-61.73323974609375H787.1999755859374V-72.0H848.0000732421873V-61.73323974609375H824.1000976562499V0.0ZM850.7999755859374 0.0 877.2666015624999 -72.0H888.4667236328124L863.6334594726561 0.0ZM905.0665527343749 0.0 880.2999572753905 -72.0H892.0667480468749L918.5333740234374 0.0ZM864.4666381835937 -28.299975585937503H903.9333618164061V-17.899877929687502H864.4666381835937ZM936.4999267578123 0.0V-72.0H952.6001586914061L987.6999694824217 -9.39993896484375L984.0332275390623 -8.533251953125001V-72.0H996.6333740234373V0.0H980.5331420898436L945.433331298828 -62.60006103515625L949.1000732421874 -63.466748046875004V0.0ZM1050.8999999999999 1.0Q1043.2333251953123 1.0 1036.7499847412107 -1.75Q1030.266644287109 -4.5 1025.4999725341795 -9.483334350585938Q1020.7333007812498 -14.466668701171876 1018.0999633789061 -21.28333740234375Q1015.4666259765623 -28.100006103515625 1015.4666259765623 -36.200006103515626Q1015.4666259765623 -44.30000610351563 1018.0666290283202 -51.01667175292969Q1020.666632080078 -57.73333740234375 1025.4166381835935 -62.68333740234375Q1030.1666442871092 -67.63333740234376 1036.6499847412108 -70.31666870117188Q1043.1333251953124 -73.0 1050.8666687011716 -73.0Q1059.5000183105467 -73.0 1066.4166992187497 -69.5999969482422Q1073.333380126953 -66.19999389648437 1077.7500549316405 -60.033322143554685Q1082.1667297363279 -53.866650390625004 1083.1667297363279 -45.5999755859375H1070.4332580566404Q1069.1665893554687 -53.699951171875 1063.8832733154295 -58.0499267578125Q1058.5999572753904 -62.39990234375 1050.9666687011718 -62.39990234375Q1044.3333679199218 -62.39990234375 1039.3000579833983 -59.21658630371094Q1034.266748046875 -56.03327026367188 1031.4667602539062 -50.18329467773438Q1028.6667724609374 -44.33331909179688 1028.6667724609374 -36.266674804687504Q1028.6667724609374 -28.13336181640625 1031.500094604492 -22.150048828125Q1034.3334167480466 -16.16673583984375 1039.4000610351559 -12.883416748046875Q1044.4667053222654 -9.60009765625 1051.0666748046874 -9.60009765625Q1058.4999511718747 -9.60009765625 1063.816598510742 -13.933404541015625Q1069.1332458496092 -18.26671142578125 1070.4999206542966 -26.333355712890626H1083.366729736328Q1082.1667236328124 -18.066680908203125 1077.716714477539 -11.900009155273438Q1073.2667053222654 -5.73333740234375 1066.3833587646482 -2.366668701171875Q1059.500012207031 1.0 1050.8999999999999 1.0ZM1101.6999267578124 0.0V-72.0H1114.7000732421873V0.0ZM1107.8999877929684 0.0V-10.26676025390625H1153.5000366210936V0.0ZM1107.8999877929684 -31.966607666015626V-42.100030517578126H1149.9667053222654V-31.966607666015626ZM1107.8999877929684 -61.73323974609375V-72.0H1152.433361816406V-61.73323974609375Z"></path></g><g transform="translate(274.85 99.44) scale(0.13000)"><path fill="currentColor" d="M7.4000732421875 0.0V-72.0H37.8666259765625Q45.666619873046876 -72.0 51.18327941894532 -69.40000610351564Q56.69993896484375 -66.80001220703126 59.649932861328125 -62.00001831054688Q62.599926757812504 -57.200024414062504 62.599926757812504 -50.56669311523438Q62.599926757812504 -43.933361816406254 59.63326721191407 -39.06670227050782Q56.66660766601563 -34.200042724609375 51.14994812011719 -31.51671447753906Q45.63328857421875 -28.83338623046875 37.8666259765625 -28.83338623046875H15.46661376953125V-37.5666259765625H37.399969482421874Q44.5000244140625 -37.5666259765625 48.250048828125 -40.983306884765625Q52.000073242187504 -44.39998779296875 52.000073242187504 -50.533361816406256Q52.000073242187504 -56.66673583984375 48.28338317871094 -59.966748046875004Q44.56669311523438 -63.266760253906256 37.399969482421874 -63.266760253906256H17.9999267578125V0.0ZM109.50007324218751 0.0V-72.0H120.09992675781251V0.0ZM157.16677246093752 0.0V-72.0H167.76662597656252V0.0ZM114.70001220703126 -41.86661987304688H161.90003662109376V-33.13338012695313H114.70001220703126ZM250.69998779296878 1.0Q243.03333129882816 1.0 236.61667480468753 -1.7333343505859378Q230.20001831054688 -4.4666687011718755 225.48335876464844 -9.48333740234375Q220.76669921875 -14.500006103515625 218.15003662109376 -21.31667175292969Q215.53337402343752 -28.133337402343752 215.53337402343752 -36.300000000000004Q215.53337402343752 -47.09999389648438 220.0333679199219 -55.38332824707032Q224.53336181640626 -63.666662597656256 232.483349609375 -68.33333129882813Q240.43333740234377 -73.0 250.59998779296876 -73.0Q260.9666381835938 -73.0 268.89996032714845 -68.33333129882813Q276.8332824707031 -63.666662597656256 281.3499420166016 -55.36666259765626Q285.8666015625 -47.066662597656254 285.8666015625 -36.2Q285.8666015625 -28.066668701171878 283.24993896484375 -21.250003051757815Q280.63327636718753 -14.433337402343751 275.9166168212891 -9.450003051757813Q271.19995727539066 -4.4666687011718755 264.74996643066413 -1.7333343505859378Q258.29997558593755 1.0 250.69998779296878 1.0ZM250.59998779296876 -7.9999023437500005Q257.83334960937503 -7.9999023437500005 263.33337097167976 -11.633248901367189Q268.8333923339844 -15.266595458984376 271.95007019042976 -21.683285522460938Q275.06674804687503 -28.0999755859375 275.06674804687503 -36.4Q275.06674804687503 -44.6000244140625 272.0000701904297 -50.83338012695313Q268.9333923339844 -57.06673583984375 263.43337097167966 -60.533416748046875Q257.933349609375 -64.00009765625 250.59998779296876 -64.00009765625Q243.29995727539065 -64.00009765625 237.83327026367192 -60.533416748046875Q232.36658325195316 -57.06673583984375 229.34990539550785 -50.88338012695313Q226.3332275390625 -44.700024414062504 226.3332275390625 -36.4Q226.3332275390625 -27.999975585937502 229.39990539550783 -21.616619873046876Q232.46658325195315 -15.233264160156251 237.9332702636719 -11.616583251953125Q243.39995727539065 -7.9999023437500005 250.59998779296876 -7.9999023437500005ZM348.300048828125 0.0V-63.266760253906256H324.0000244140625V-72.0H383.19992675781253V-63.266760253906256H358.89990234375V0.0ZM456.49998779296874 1.0Q448.8333312988281 1.0 442.4166748046875 -1.7333343505859378Q436.00001831054686 -4.4666687011718755 431.2833587646484 -9.48333740234375Q426.56669921875 -14.500006103515625 423.9500366210938 -21.31667175292969Q421.3333740234375 -28.133337402343752 421.3333740234375 -36.300000000000004Q421.3333740234375 -47.09999389648438 425.8333679199219 -55.38332824707032Q430.33336181640624 -63.666662597656256 438.283349609375 -68.33333129882813Q446.23333740234375 -73.0 456.3999877929688 -73.0Q466.7666381835937 -73.0 474.69996032714846 -68.33333129882813Q482.63328247070314 -63.666662597656256 487.1499420166016 -55.36666259765626Q491.6666015625 -47.066662597656254 491.6666015625 -36.2Q491.6666015625 -28.066668701171878 489.0499389648437 -21.250003051757815Q486.4332763671875 -14.433337402343751 481.71661682128905 -9.450003051757813Q476.9999572753906 -4.4666687011718755 470.5499664306641 -1.7333343505859378Q464.0999755859375 1.0 456.49998779296874 1.0ZM456.3999877929688 -7.9999023437500005Q463.633349609375 -7.9999023437500005 469.1333709716797 -11.633248901367189Q474.6333923339844 -15.266595458984376 477.7500701904297 -21.683285522460938Q480.866748046875 -28.0999755859375 480.866748046875 -36.4Q480.866748046875 -44.6000244140625 477.80007019042966 -50.83338012695313Q474.7333923339844 -57.06673583984375 469.23337097167973 -60.533416748046875Q463.733349609375 -64.00009765625 456.3999877929688 -64.00009765625Q449.09995727539064 -64.00009765625 443.6332702636719 -60.533416748046875Q438.1665832519531 -57.06673583984375 435.1499053955078 -50.88338012695313Q432.1332275390625 -44.700024414062504 432.1332275390625 -36.4Q432.1332275390625 -27.999975585937502 435.1999053955078 -21.616619873046876Q438.26658325195314 -15.233264160156251 443.7332702636719 -11.616583251953125Q449.1999572753906 -7.9999023437500005 456.3999877929688 -7.9999023437500005ZM573.3666748046875 1.0Q562.1333557128906 1.0 553.9333618164062 -3.5333312988281254Q545.7333679199219 -8.06666259765625 541.2833709716797 -16.266659545898438Q536.8333740234375 -24.466656494140626 536.8333740234375 -35.566656494140624Q536.8333740234375 -46.6333251953125 541.2667022705078 -55.04999389648438Q545.7000305175782 -63.46666259765625 553.5833557128906 -68.23333129882812Q561.4666809082031 -73.0 571.8 -73.0Q580.0333129882813 -73.0 586.68330078125 -69.93333740234375Q593.3332885742187 -66.8666748046875 597.5499511718749 -61.483346557617196Q601.7666137695312 -56.10001831054688 602.6332824707031 -49.0000244140625H592.0334289550781Q591.0334289550781 -55.900054931640625 585.6167358398437 -59.950076293945315Q580.2000427246094 -64.00009765625 572.0666687011719 -64.00009765625Q564.6999694824219 -64.00009765625 559.1999450683594 -60.51674804687501Q553.6999206542969 -57.033398437500004 550.6665740966797 -50.733374023437506Q547.6332275390625 -44.433349609375 547.6332275390625 -35.79998779296875Q547.6332275390625 -27.066632080078126 550.7332427978515 -20.81661376953125Q553.8332580566406 -14.566595458984375 559.749951171875 -11.249917602539064Q565.6666442871094 -7.933239746093751 574.0666748046875 -7.933239746093751Q580.1333435058593 -7.933239746093751 584.7333557128907 -9.599911499023438Q589.3333679199219 -11.266583251953126 592.6667358398438 -14.633270263671875L602.9999389648438 -10.699993896484376Q597.3999450683593 -4.899993896484375 590.0832885742187 -1.9499969482421875Q582.7666320800781 1.0 573.3666748046875 1.0ZM592.4000854492188 -10.699993896484376V-32.8333984375L595.5000854492188 -29.7333984375H573.9666748046875V-38.46663818359375H602.9999389648438V-10.699993896484376ZM651.866748046875 0.0V-72.0H680.33330078125Q688.0666320800782 -72.0 693.5999572753907 -69.45000305175782Q699.1332824707032 -66.90000610351562 702.0999420166016 -62.33334655761719Q705.0666015625001 -57.76668701171875 705.0666015625001 -51.56669311523438Q705.0666015625001 -45.40003051757813 702.0999420166016 -40.78336791992188Q699.1332824707032 -36.16670532226563 693.5999572753907 -33.5833740234375Q688.0666320800782 -31.000042724609376 680.33330078125 -31.000042724609376H659.9332885742188V-39.566625976562506H679.9999694824219Q687.1666870117188 -39.566625976562506 690.9167114257813 -42.74997863769532Q694.6667358398438 -45.93333129882813 694.6667358398438 -51.533361816406256Q694.6667358398438 -57.10005493164063 690.9667114257813 -60.18340759277344Q687.2666870117188 -63.266760253906256 679.9999694824219 -63.266760253906256H662.4666015625V0.0ZM693.533447265625 0.0 658.3665893554688 -36.266632080078125H671.2664855957031L708.7332763671875 0.0ZM749.8000244140625 0.0 776.9333984375 -72.0H786.1332763671875L760.1665405273437 0.0ZM805.533447265625 0.0 779.6000427246094 -72.0H789.333251953125L816.4666259765626 0.0ZM763.5333618164062 -28.7000244140625H802.0666381835938V-19.900122070312502H763.5333618164062ZM863.1000732421876 0.0V-72.0H893.5666259765626Q901.366619873047 -72.0 906.8832794189454 -69.40000610351564Q912.3999389648438 -66.80001220703126 915.3499328613282 -62.00001831054688Q918.2999267578125 -57.200024414062504 918.2999267578125 -50.56669311523438Q918.2999267578125 -43.933361816406254 915.3332672119141 -39.06670227050782Q912.3666076660156 -34.200042724609375 906.8499481201172 -31.51671447753906Q901.3332885742188 -28.83338623046875 893.5666259765626 -28.83338623046875H871.1666137695313V-37.5666259765625H893.0999694824219Q900.2000244140626 -37.5666259765625 903.9500488281251 -40.983306884765625Q907.7000732421875 -44.39998779296875 907.7000732421875 -50.533361816406256Q907.7000732421875 -56.66673583984375 903.9833831787109 -59.966748046875004Q900.2666931152344 -63.266760253906256 893.0999694824219 -63.266760253906256H873.6999267578126V0.0ZM965.2000732421876 0.0V-72.0H975.7999267578126V0.0ZM1012.8667724609376 0.0V-72.0H1023.4666259765626V0.0ZM970.4000122070313 -41.86661987304688H1017.6000366210939V-33.13338012695313H970.4000122070313ZM1074.3000732421876 0.0V-72.0H1084.8999267578126V0.0ZM1135.7000732421877 0.0V-72.0H1146.2999267578127V0.0ZM1140.9000122070315 0.0V-8.73323974609375H1185.6999633789064V0.0ZM1140.9000122070315 -32.93339233398438V-41.599969482421876H1182.1332946777345V-32.93339233398438ZM1140.9000122070315 -63.266760253906256V-72.0H1184.7666381835938V-63.266760253906256ZM1283.4000000000003 -32.000091552734375V-44.366632080078126H1295.766540527344V-32.000091552734375ZM1417.8333984375004 0.0 1390.700024414063 -72.0H1401.899877929688L1425.6666687011723 -6.3998291015625H1423.0333129882818L1446.7667663574223 -72.0H1457.366625976563L1430.2332519531255 0.0ZM1504.000073242188 0.0V-72.0H1514.599926757813V0.0ZM1571.7999816894535 0.0V-8.79990234375H1590.7333374023442Q1599.3333618164068 -8.79990234375 1605.4833831787114 -12.283245849609376Q1611.633404541016 -15.766589355468751 1614.916751098633 -21.999945068359377Q1618.2000976562504 -28.23330078125 1618.2000976562504 -36.4Q1618.2000976562504 -44.46669921875 1614.9334167480474 -50.500054931640626Q1611.6667358398443 -56.53341064453125 1605.5500488281255 -59.866754150390626Q1599.4333618164067 -63.20009765625 1590.7333374023442 -63.20009765625H1571.899975585938V-72.0H1590.7333374023442Q1602.2999877929692 -72.0 1610.899975585938 -67.58333129882813Q1619.4999633789066 -63.166662597656256 1624.249957275391 -55.11666259765626Q1628.9999511718754 -47.066662597656254 1628.9999511718754 -36.2Q1628.9999511718754 -25.33333740234375 1624.1999572753912 -17.183337402343753Q1619.3999633789067 -9.03333740234375 1610.849975585938 -4.516668701171875Q1602.2999877929692 0.0 1590.8333374023441 0.0ZM1565.400073242188 0.0V-72.0H1575.999926757813V0.0ZM1676.700073242188 0.0V-72.0H1687.299926757813V0.0ZM1681.9000122070318 0.0V-8.73323974609375H1726.6999633789067V0.0ZM1681.9000122070318 -32.93339233398438V-41.599969482421876H1723.1332946777347V-32.93339233398438ZM1681.9000122070318 -63.266760253906256V-72.0H1725.766638183594V-63.266760253906256ZM1703.033258056641 -79.30000000000001H1693.566705322266L1704.4000671386723 -95.0H1719.1999145507816ZM1804.5999877929692 1.0Q1796.9333312988285 1.0 1790.516674804688 -1.7333343505859378Q1784.1000183105473 -4.4666687011718755 1779.3833587646488 -9.48333740234375Q1774.6666992187504 -14.500006103515625 1772.050036621094 -21.31667175292969Q1769.4333740234379 -28.133337402343752 1769.4333740234379 -36.300000000000004Q1769.4333740234379 -47.09999389648438 1773.9333679199221 -55.38332824707032Q1778.4333618164067 -63.666662597656256 1786.3833496093753 -68.33333129882813Q1794.3333374023441 -73.0 1804.499987792969 -73.0Q1814.8666381835942 -73.0 1822.7999603271487 -68.33333129882813Q1830.7332824707034 -63.666662597656256 1835.2499420166018 -55.36666259765626Q1839.7666015625005 -47.066662597656254 1839.7666015625005 -36.2Q1839.7666015625005 -28.066668701171878 1837.1499389648443 -21.250003051757815Q1834.533276367188 -14.433337402343751 1829.8166168212895 -9.450003051757813Q1825.099957275391 -4.4666687011718755 1818.6499664306643 -1.7333343505859378Q1812.1999755859379 1.0 1804.5999877929692 1.0ZM1804.499987792969 -7.9999023437500005Q1811.7333496093754 -7.9999023437500005 1817.23337097168 -11.633248901367189Q1822.7333923339847 -15.266595458984376 1825.85007019043 -21.683285522460938Q1828.9667480468754 -28.0999755859375 1828.9667480468754 -36.4Q1828.9667480468754 -44.6000244140625 1825.9000701904301 -50.83338012695313Q1822.8333923339846 -57.06673583984375 1817.3333709716799 -60.533416748046875Q1811.8333496093753 -64.00009765625 1804.499987792969 -64.00009765625Q1797.199957275391 -64.00009765625 1791.7332702636722 -60.533416748046875Q1786.2665832519535 -57.06673583984375 1783.2499053955082 -50.88338012695313Q1780.233227539063 -44.700024414062504 1780.233227539063 -36.4Q1780.233227539063 -27.999975585937502 1783.2999053955082 -21.616619873046876Q1786.3665832519534 -15.233264160156251 1791.8332702636721 -11.616583251953125Q1797.299957275391 -7.9999023437500005 1804.499987792969 -7.9999023437500005Z"></path></g></symbol></svg>
+
+<header class="site-header" id="header">
+  <div class="wrap">
+    <a class="brand" href="#accueil" aria-label="Studio Constance, accueil"><svg viewBox="0 0 789.4 123.4" aria-hidden="true"><use href="#sc-nom"/></svg></a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="#a-propos" data-nav="a-propos">À propos</a>
+      <a href="#services" data-nav="services">Services</a>
+      <a href="#portfolio" data-nav="portfolio">Portfolio</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+    <a class="btn header-cta" href="https://calendly.com/studio-constance/30min" target="_blank" rel="noopener">Réserver un appel</a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="wrap">
+      <a href="#accueil">Accueil</a><a href="#a-propos">À propos</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
+      <a class="btn" href="https://calendly.com/studio-constance/30min" target="_blank" rel="noopener">Réserver un appel découverte</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ===================== ACCUEIL ===================== -->
+<div data-view="accueil">
+  <section class="hero">
+    <div class="wrap">
+      <div class="inner">
+        <p class="surtitre">Photographe &amp; vidéaste · Versailles · Paris</p>
+        <h1 class="titre">Des visuels pensés pour <em>booster</em><br>ta présence en ligne</h1>
+        <p class="lead">Photos, vidéos et reels pour les marques, les entreprises et les entrepreneurs. Un tournage, une bibliothèque de contenus prêts à publier sur ton site, tes réseaux et tes supports.</p>
+        <div class="actions">
+          <a class="btn" href="https://calendly.com/studio-constance/30min" target="_blank" rel="noopener">Réserver un appel découverte <span class="fleche">→</span></a>
+          <a class="btn ghost" href="#portfolio">Voir les réalisations</a>
+        </div>
+        <p class="petit-plus">30 minutes en visio, sans engagement.</p>
+      </div>
+      <div class="hero-media">
+        <figure class="photo r-34 side reveal"><img src="img/photo/g-04.jpg" alt="Mains d'un joaillier au travail, Maison Salmon"></figure>
+        <figure class="photo r-169 reveal"><img src="img/photo/constance-09.jpg" alt="Constance filme avec une caméra, dans un studio lumineux"></figure>
+        <figure class="photo r-34 side reveal"><img src="img/work/manon-2024.jpg" alt="Verre de rosé Manon face à la mer"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="logos">
+    <p class="surtitre">Ils m'ont fait confiance</p>
+    <div class="marquee" aria-label="Clients : House of Peau, Brigitte Bardot, Famille Ravoire, Manon, Jod, Fondation Anne de Gaulle, Gotham, Maison Salmon, Magrey &amp; Sons, Hungry &amp; Foolish, Fujifilm, La Tour Saint-Hilaire, Mövenpick, Lecos Yoga">
+      <div class="marquee-track" aria-hidden="true">
+        <div class="logo-set">
+          <img src="img/logo/house-of-peau.png" alt=""><img src="img/logo/brigitte-bardot.png" alt=""><img src="img/logo/famille-ravoire.png" alt=""><img src="img/logo/manon.png" alt=""><img src="img/logo/jod.png" alt=""><img class="large" src="img/logo/fondation-anne-de-gaulle.png" alt=""><img class="fin" src="img/logo/gotham.png" alt=""><img class="large" src="img/logo/salmon.png" alt=""><img src="img/logo/magrey.png" alt=""><img src="img/logo/hungry-foolish.png" alt=""><img class="large" src="img/logo/fujifilm.png" alt=""><img class="haut" src="img/logo/saint-hilaire.png" alt=""><img class="large" src="img/logo/movenpick.png" alt=""><img src="img/logo/lecos-yoga.png" alt="">
+        </div>
+        <div class="logo-set">
+          <img src="img/logo/house-of-peau.png" alt=""><img src="img/logo/brigitte-bardot.png" alt=""><img src="img/logo/famille-ravoire.png" alt=""><img src="img/logo/manon.png" alt=""><img src="img/logo/jod.png" alt=""><img class="large" src="img/logo/fondation-anne-de-gaulle.png" alt=""><img class="fin" src="img/logo/gotham.png" alt=""><img class="large" src="img/logo/salmon.png" alt=""><img src="img/logo/magrey.png" alt=""><img src="img/logo/hungry-foolish.png" alt=""><img class="large" src="img/logo/fujifilm.png" alt=""><img class="haut" src="img/logo/saint-hilaire.png" alt=""><img class="large" src="img/logo/movenpick.png" alt=""><img src="img/logo/lecos-yoga.png" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(40px,5vw,72px)">
+    <div class="wrap split media-small">
+      <figure class="photo r-45 reveal"><img src="img/photo/constance-04.jpg" alt="Constance assise au sol avec son appareil photo"></figure>
+      <div class="text-col reveal">
+        <p class="surtitre">Ma démarche</p>
+        <h2 class="t2">« De combien de photos ou de vidéos ai-je <em>besoin</em> ? »</h2>
+        <div class="prose muted">
+          <p>On me pose souvent la question. Mais avant de penser au nombre de contenus, il faut s'en poser une autre : qu'est-ce que tu veux transmettre, et à qui ?</p>
+          <p>Je ne me contente pas de produire de belles images. J'accompagne chaque client dans la création de contenus pensés pour servir ses objectifs :</p>
+        </div>
+        <ul class="objectifs">
+          <li>Faire connaître ton expertise</li>
+          <li>Attirer de nouveaux clients</li>
+          <li>Affirmer ton identité de marque</li>
+          <li>Développer ta notoriété</li>
+        </ul>
+        <p class="muted" style="margin:0">Chaque shooting crée une bibliothèque de contenus cohérente, à exploiter pendant des semaines, voire des mois.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section beige" style="padding-block:clamp(72px,9vw,120px)">
+    <div class="wrap">
+      <div class="chiffres">
+        <div class="chiffre"><span class="pre">Depuis</span><span class="n" data-count="2021" data-from="2000">2021</span><p>à créer des images pour les marques</p></div>
+        <div class="chiffre"><span class="pre">Plus de</span><span class="n"><span data-count="200">200</span><small>+</small></span><p>vidéos réalisées et montées</p></div>
+        <div class="chiffre"><span class="pre">Plus de</span><span class="n"><span data-count="100">100</span><small>+</small></span><p>shootings photo et vidéo</p></div>
+        <div class="chiffre"><span class="pre">Plus de</span><span class="n"><span data-count="50">50</span><small>+</small></span><p>marques et entreprises accompagnées</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split reverse">
+      <figure class="photo r-23 reveal"><img src="img/photo/shooting-beaute.jpg" alt="Soin du visage en institut, shooting beauté"></figure>
+      <div class="text-col reveal">
+        <p class="surtitre">Un shooting pour ta marque</p>
+        <h2 class="t1">Ta com', <em>clé en main</em></h2>
+        <div class="prose muted">
+          <p>Je sais qu'être présent en ligne et publier régulièrement est devenu un deuxième métier : il faut du temps, des idées, et savoir se mettre en avant. C'est exactement là que j'interviens.</p>
+          <p>Je crée ton contenu, pour que tu aies tout sous la main pour communiquer. Des entrepreneurs aux marques, chaque projet a le même objectif : te rendre visible, crédible et mémorable auprès de tes clients.</p>
+        </div>
+        <div class="actions"><a class="btn ghost" href="#services">Découvrir les services <span class="fleche">→</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section brun">
+    <div class="wrap">
+      <div class="carousel-head">
+        <div class="head" style="margin:0"><p class="surtitre">Ce qu'on met en avant</p><h2 class="t1">Tout ce qui fait <em>ta</em> marque</h2></div>
+        <div class="arrows"><button class="arrow" type="button" data-scroll="topics" data-dir="-1" aria-label="Précédent">←</button><button class="arrow" type="button" data-scroll="topics" data-dir="1" aria-label="Suivant">→</button></div>
+      </div>
+      <div class="track" id="topics">
+        <article class="card"><figure class="photo r-45"><img src="img/photo/topic-espace.jpg" alt="Espace de travail lumineux" loading="lazy"></figure><h3 class="st">Ton espace de travail</h3><p>Bureaux, ateliers, boutique, showroom…</p></article>
+        <article class="card"><figure class="photo r-45"><img src="img/photo/topic-produit.jpg" alt="Main tenant un produit" loading="lazy"></figure><h3 class="st">Ton produit</h3><p>Seul, en situation ou en cours de fabrication.</p></article>
+        <article class="card"><figure class="photo r-45"><img src="img/photo/topic-expertise.jpg" alt="Mains d'artisan au travail" loading="lazy"></figure><h3 class="st">Ton expertise et ton savoir-faire</h3><p>Process, méthode, coulisses…</p></article>
+        <article class="card"><figure class="photo r-45"><img src="img/photo/topic-equipe.jpg" alt="Portrait souriant" loading="lazy"></figure><h3 class="st">Ton équipe</h3><p>Portraits, ambiance de travail, culture d'entreprise.</p></article>
+        <article class="card"><figure class="photo r-45"><img src="img/photo/topic-evenements.jpg" alt="Soirée d'entreprise" loading="lazy"></figure><h3 class="st">Tes événements</h3><p>Capter les temps forts et l'ambiance.</p></article>
+        <article class="card"><figure class="photo r-45"><img src="img/photo/topic-histoire.jpg" alt="Portrait d'une entrepreneuse dans son salon" loading="lazy"></figure><h3 class="st">Ton histoire et tes valeurs</h3><p>Parcours, engagement, démarche responsable.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="head center"><p class="surtitre">Pourquoi investir dans son image</p><h2 class="t1">Des images qui <em>travaillent</em> pour toi</h2></div>
+      <div class="raisons narrow" style="margin-inline:auto">
+        <div class="raison reveal"><span class="num">01.</span><h3 class="st">Le premier point de contact avec tes clients</h3><p>Aujourd'hui, l'image est souvent la première chose qui te représente, avant même un échange direct. Des visuels professionnels renforcent ta crédibilité et transmettent ton positionnement dès les premières secondes.</p></div>
+        <div class="raison reveal"><span class="num">02.</span><h3 class="st">Une stratégie, pas juste de belles photos</h3><p>Chaque contenu sert un objectif précis : faire connaître ton expertise, attirer de nouveaux clients, installer ton identité ou faire grandir ta notoriété.</p></div>
+        <div class="raison reveal"><span class="num">03.</span><h3 class="st">Des contenus prêts à être utilisés, partout</h3><p>Site internet, réseaux sociaux, supports commerciaux : tes contenus sont pensés dès le départ pour ces usages, prêts à être diffusés sans retravail.</p></div>
+        <div class="raison reveal"><span class="num">04.</span><h3 class="st">Une bibliothèque qui dure dans le temps</h3><p>Une session bien préparée alimente ta communication pendant des semaines, voire des mois. Un investissement qui continue de travailler pour toi bien après le tournage.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section beige">
+    <div class="wrap">
+      <div class="head center"><p class="surtitre">Services</p><h2 class="t1">Quatre formules, <em>une seule</em> interlocutrice</h2><p class="lead">Des packs photo et vidéo pour communiquer dans la durée, ou des prestations à la carte pour un besoin précis.</p></div>
+      <div class="offres">
+        <button class="offre zoom reveal" type="button" data-go="services" data-target="visibility"><figure class="photo r-45"><img src="img/photo/g-02.jpg" alt="" loading="lazy"></figure><span class="type">Pack · demi-journée</span><h3>Visibility</h3><p>Plusieurs semaines de contenus prêts à publier, en une demi-journée de tournage.</p><span class="lien">Découvrir</span></button>
+        <button class="offre zoom reveal" type="button" data-go="services" data-target="levelup"><figure class="photo r-45"><img src="img/photo/g-07.jpg" alt="" loading="lazy"></figure><span class="type">Pack · journée</span><h3>Level Up</h3><p>Une image de marque forte, et de quoi alimenter tes réseaux pendant plusieurs mois.</p><span class="lien">Découvrir</span></button>
+        <button class="offre zoom reveal" type="button" data-go="services" data-target="spotlight"><figure class="photo r-45 video"><video src="img/video/spotlight-maison-proteine.mp4" poster="img/video/spotlight-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><figcaption class="badge"><span class="rec"></span>Reel</figcaption></figure><span class="type">À la carte · vidéo</span><h3>Spotlight</h3><p>Ton expertise racontée par toi, en interview filmée, déclinée en reels.</p><span class="lien">Découvrir</span></button>
+        <button class="offre zoom reveal" type="button" data-go="services" data-target="photographie"><figure class="photo r-45"><img src="img/photo/g-01.jpg" alt="" loading="lazy"></figure><span class="type">À la carte · photo</span><h3>Photographie</h3><p>Portraits, produits, locaux, coulisses : 1 h, une demi-journée ou une journée.</p><span class="lien">Découvrir</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="head center"><p class="surtitre">Comment ça se passe</p><h2 class="t1">Rien n'est laissé au <em>hasard</em></h2></div>
+      <ol class="etapes">
+        <li class="etape reveal"><span class="num">01</span><h3 class="st">L'appel découverte</h3><p>En visio, on parle de ton activité, de ta cible et de tes objectifs.</p></li>
+        <li class="etape reveal"><span class="num">02</span><h3 class="st">L'organisation</h3><p>Je te prépare un dossier créatif sur-mesure : concept, univers visuel, idées de contenus.</p></li>
+        <li class="etape reveal"><span class="num">03</span><h3 class="st">Le shooting</h3><p>Je me déplace avec tout le matériel, chez toi, dans tes locaux ou dans un lieu choisi ensemble.</p></li>
+        <li class="etape reveal"><span class="num">04</span><h3 class="st">La livraison</h3><p>Montage, sous-titres, musique, retouche : tes contenus arrivent prêts à publier.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section beige">
+    <div class="wrap">
+      <div class="head center"><p class="surtitre">Portfolio</p><h2 class="t1">Le résultat en <em>images</em></h2></div>
+      <div class="galerie">
+        <figure class="photo r-23 reveal"><img src="img/photo/result-4.jpg" alt="Bouteille de rosé sur un muret de pierre" loading="lazy"></figure>
+        <figure class="photo r-32 reveal"><img src="img/photo/g-05.jpg" alt="Rosé et transat à l'ombre des oliviers" loading="lazy"></figure>
+        <figure class="photo r-23 reveal"><img src="img/photo/result-3.jpg" alt="Portrait d'une créatrice souriante" loading="lazy"></figure>
+        <figure class="photo r-23 reveal"><img src="img/photo/g-10.jpg" alt="Portrait d'une tatoueuse" loading="lazy"></figure>
+        <figure class="photo r-23 reveal"><img src="img/photo/result-2.jpg" alt="Mains d'un joaillier au chalumeau" loading="lazy"></figure>
+        <figure class="photo r-32 reveal"><img src="img/work/gotham.jpg" alt="Entraînement au Gotham Sports Club" loading="lazy"></figure>
+      </div>
+      <div class="actions center" style="margin-top:40px"><a class="btn ghost" href="#portfolio">Voir le portfolio <span class="fleche">→</span></a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="head center"><p class="surtitre">Avis clients</p><h2 class="t1">Ils en <em>parlent</em> mieux que moi</h2></div>
+      <div class="avis" id="avis">
+        <div class="quote-mark" aria-hidden="true">“</div>
+        <div class="avis-stage" aria-live="polite">
+          <figure class="avis-slide on"><blockquote>Un grand merci pour ce travail de grande qualité, le rendu est vraiment superbe et totalement dans l'univers et l'esprit lifestyle recherché pour Manon, le tout dans une colorimétrie complètement adaptée à l'image que nous souhaitons renvoyer.</blockquote><cite>Famille Ravoire</cite></figure>
+          <figure class="avis-slide"><blockquote>Premier projet avec Constance pour un shooting de Noël : nous avons beaucoup apprécié son approche artistique ainsi que le résultat de son travail. Nous serons ravis de travailler avec elle sur des projets futurs !</blockquote><cite>Maison Salmon</cite></figure>
+          <figure class="avis-slide"><blockquote>Son approche créative et professionnelle a vraiment permis de capturer l'essence de mon projet. Elle sait allier esthétisme et efficacité, tout en étant à l'écoute des besoins spécifiques.</blockquote><cite>Gotham Sports Club</cite></figure>
+          <figure class="avis-slide"><blockquote>C'est un vrai plaisir de travailler avec Constance, elle est très professionnelle, efficace et disponible aussi bien avant, pendant et après le shooting. Je recommande vivement.</blockquote><cite>Jod Cosmetics</cite></figure>
+          <figure class="avis-slide"><blockquote>Constance m'accompagne pour le lancement de mon activité de professeure de yoga avec un professionnalisme et une créativité incroyables. Le résultat est plus qu'à la hauteur de mes attentes et du brief que nous avions défini ensemble.</blockquote><cite>Lecos Yoga</cite></figure>
+          <figure class="avis-slide"><blockquote>Constance a réussi à se fondre dans notre séminaire et à mettre à l'aise les participants. Elle a été force de proposition pour des photos décalées et pleines de mouvement. Je la recommande les yeux fermés, ce qui est un comble pour une photographe !</blockquote><cite>Inspirations Management</cite></figure>
+          <figure class="avis-slide"><blockquote>Un grand merci à Constance pour son œil artistique et son professionnalisme. Elle a su mettre en valeur mes idées et être force de proposition pour le lancement de mon studio en ligne.</blockquote><cite>Pauwer</cite></figure>
+          <figure class="avis-slide"><blockquote>Le travail de Constance est vraiment soigné. Créative et dynamique, ce fut un vrai plaisir de travailler à ses côtés pour la réalisation de mon portrait professionnel.</blockquote><cite>Atelier Dewitte</cite></figure>
+          <figure class="avis-slide"><blockquote>Nous avons fait appel à Constance pour deux tournages, à Montauban et à Dijon. Elle a été professionnelle et nous sommes très satisfaits du résultat.</blockquote><cite>Agence Hungry &amp; Foolish</cite></figure>
+          <figure class="avis-slide"><blockquote>Constance s'est montrée très disponible et à l'écoute de nos besoins. Je ne peux que la recommander vivement pour son enthousiasme et la qualité de son travail !</blockquote><cite>Basilic &amp; Beurre Salé</cite></figure>
+          <figure class="avis-slide"><blockquote>Toujours à l'écoute, elle sait faire preuve d'adaptation, que ce soit pendant le tournage ou en post-production. C'est un vrai plaisir de travailler en sa compagnie.</blockquote><cite>Charlet</cite></figure>
+          <figure class="avis-slide"><blockquote>Elle a su me mettre à l'aise, ce qui n'était pas évident du tout, et mettre en valeur ce que je voulais. Le rendu est magnifique, je suis ravie et je recommande à 1000 %.</blockquote><cite>Yoba by Hélène</cite></figure>
+          <figure class="avis-slide"><blockquote>Merci infiniment ! Ton travail, je le trouve incroyable. Merci également pour ta gentillesse, ravie qu'on ait pu se croiser durant ce shooting.</blockquote><cite>Coldwell Banker</cite></figure>
+          <figure class="avis-slide"><blockquote>Nous sommes ravis d'avoir travaillé avec Constance pour notre événement annuel et recommandons Constance !</blockquote><cite>Sesam LLD</cite></figure>
+        </div>
+        <div class="avis-nav">
+          <button class="arrow" type="button" id="avis-prev" aria-label="Avis précédent">←</button>
+          <div class="dots" id="avis-dots"></div>
+          <button class="arrow" type="button" id="avis-next" aria-label="Avis suivant">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="head center" style="margin-bottom:36px"><h2 class="t2"><a href="https://www.instagram.com/studio.constance/" target="_blank" rel="noopener" style="text-decoration:none">@studio.<em>constance</em></a></h2></div>
+      <div class="insta">
+        <a class="photo zoom" href="https://www.instagram.com/studio.constance/" target="_blank" rel="noopener"><img src="img/insta/1.jpg" alt="Publication Instagram : les 5 photos qui boostent ta visibilité" loading="lazy"></a>
+        <a class="photo zoom" href="https://www.instagram.com/studio.constance/" target="_blank" rel="noopener"><img src="img/insta/2.jpg" alt="Publication Instagram : cuvée Brigitte Bardot" loading="lazy"></a>
+        <a class="photo zoom" href="https://www.instagram.com/studio.constance/" target="_blank" rel="noopener"><img src="img/insta/3.jpg" alt="Publication Instagram : mes services pour les marques" loading="lazy"></a>
+        <a class="photo zoom" href="https://www.instagram.com/studio.constance/" target="_blank" rel="noopener"><img src="img/insta/4.jpg" alt="Publication Instagram : pierres précieuses chez Maison Salmon" loading="lazy"></a>
+        <a class="photo zoom" href="https://www.instagram.com/studio.constance/" target="_blank" rel="noopener"><img src="img/insta/5.jpg" alt="Publication Instagram : campagne Saint-Valentin Maison Salmon" loading="lazy"></a>
+        <a class="photo zoom" href="https://www.instagram.com/studio.constance/" target="_blank" rel="noopener"><img src="img/insta/6.jpg" alt="Publication Instagram : showroom Maison Salmon" loading="lazy"></a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== À PROPOS ===================== -->
+<div data-view="a-propos" hidden>
+  <section class="page-hero">
+    <div class="wrap split media-small">
+      <figure class="photo r-23 reveal"><img src="img/photo/constance-14.jpg" alt="Portrait de Constance dans un studio blanc"></figure>
+      <div class="text-col">
+        <p class="surtitre">À propos</p>
+        <h1 class="t1">Je suis Constance, photographe et vidéaste, basée à <em>Versailles</em>.</h1>
+        <p class="lead">J'accompagne les marques et les entreprises dans leur communication, pour mettre en valeur leurs services ou leurs produits avec des visuels qui font grandir leur business.</p>
+        <div class="actions"><a class="btn" href="https://calendly.com/studio-constance/30min" target="_blank" rel="noopener">Faire connaissance <span class="fleche">→</span></a><a class="btn ghost" href="#portfolio">Voir mon travail</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section brun" style="padding-block:clamp(72px,9vw,120px)">
+    <div class="wrap chiffres">
+      <div class="chiffre"><span class="pre">Le studio depuis</span><span class="n" data-count="2021" data-from="2000">2021</span><p>des contenus fidèles à l'univers de chaque client</p></div>
+      <div class="chiffre"><span class="pre">Formée pendant</span><span class="n"><span data-count="5">5</span><small>ans</small></span><p>au visual merchandising : l'art de valoriser un produit</p></div>
+      <div class="chiffre"><span class="pre">Plus de</span><span class="n"><span data-count="200">200</span><small>+</small></span><p>vidéos réalisées, des reels aux films de marque</p></div>
+      <div class="chiffre"><span class="pre">À mon compte</span><span class="n"><span data-count="100">100</span><small>%</small></span><p>depuis 2024, pour les marques et les entrepreneurs</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="text-col reveal">
+        <p class="surtitre">Mes débuts</p>
+        <h2 class="t2">De la vitrine à la <em>caméra</em></h2>
+        <div class="prose muted">
+          <p>Tout commence par un stage de troisième chez Publicis, où j'assiste à un shooting produit pour une gamme Garnier. L'expérience me marque, mais je choisis une autre voie : pendant cinq ans, j'étudie le visual merchandising, l'art de valoriser un produit et de le vendre à travers une vitrine. Je travaille au siège d'Eden Park, chez Nike, puis au BHV Marais.</p>
+          <p>À la fin de mes études, en 2019, je pars un an en Australie pour perfectionner mon anglais. Sur place, je filme et je photographie presque instinctivement, pour garder une trace du voyage. J'achète même un drone, sans la moindre expérience.</p>
+          <p>Je rentre en France début 2020, en plein Covid. Sans travail possible, je prends une décision : me reconvertir. Je veux un métier flexible et créatif, où je peux construire quelque chose à moi. Je me tourne vers la vidéo et je me forme seule pendant tout le confinement.</p>
+        </div>
+      </div>
+      <figure class="photo r-45 reveal"><img src="img/photo/constance-10.jpg" alt="Constance marche dans un studio lumineux" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="section beige">
+    <div class="wrap">
+      <div class="head center"><p class="surtitre">Mon parcours</p><h2 class="t1">L'exigence du luxe, l'énergie de <em>l'événementiel</em></h2><p class="lead">Diplômée de Sup de Création puis formée à l'École Grain, j'ai développé une approche qui mêle direction artistique, narration visuelle et maîtrise technique.</p></div>
+      <ol class="frise narrow" style="margin-inline:auto">
+        <li class="reveal"><span class="quand">Les débuts</span><h3 class="st">Publicis, puis le visual merchandising</h3><p>Un premier shooting produit pour Garnier, puis Eden Park, Nike et le BHV Marais.</p></li>
+        <li class="reveal"><span class="quand">2019</span><h3 class="st">Un an en Australie</h3><p>La caméra devient un réflexe.</p></li>
+        <li class="reveal"><span class="quand">2020</span><h3 class="st">La reconversion</h3><p>Autodidacte pendant le confinement, puis Sup de Création et l'École Grain.</p></li>
+        <li class="reveal"><span class="quand">En agence</span><h3 class="st">Extreme Agency</h3><p>Des campagnes pour Cheval Blanc, Boucheron ou Piaget : l'exigence du détail et la rigueur de l'image au service d'une marque.</p></li>
+        <li class="reveal"><span class="quand">En agence</span><h3 class="st">Fever</h3><p>Photos et vidéos pour Aperol, Saint-Germain, le Ritz, Tableau Paris : capter l'énergie, l'instant, l'atmosphère.</p></li>
+        <li class="reveal"><span class="quand">2021</span><h3 class="st">Studio Constance</h3><p>Films de marque, vidéos publicitaires, reportages, portraits, en direct avec mes clients.</p></li>
+        <li class="reveal"><span class="quand">2024</span><h3 class="st">100 % à mon compte</h3><p>Avec des marques, des entreprises et des entrepreneurs.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section brun center">
+    <div class="wrap narrow" style="display:grid;gap:28px">
+      <p class="surtitre">Ils m'ont formée à l'exigence</p>
+      <h2 class="t2">Des maisons pour lesquelles j'ai <em>travaillé</em></h2>
+      <div class="maisons"><span>Cheval Blanc</span><span>Boucheron</span><span>Piaget</span><span>Louis Vuitton</span><span>Aperol</span><span>Saint-Germain</span><span>Le Ritz</span><span>Tableau Paris</span><span>Fujifilm</span><span>Mövenpick</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split reverse">
+      <figure class="photo r-23 reveal"><img src="img/photo/constance-17.jpg" alt="Constance au travail sur son ordinateur" loading="lazy"></figure>
+      <div class="text-col reveal">
+        <p class="surtitre">Ma façon de travailler</p>
+        <h2 class="t2">Organisée, et prête pour <em>l'imprévu</em></h2>
+        <div class="prose muted">
+          <p>Je suis quelqu'un d'organisé. Chaque projet démarre par un brief et un dossier créatif, avec une direction qu'on valide ensemble avant le premier jour de tournage.</p>
+          <p>Mais je sais aussi m'adapter : un planning qui change, une idée qui surgit sur le moment. J'ai appris à composer avec l'imprévu sans perdre le fil.</p>
+        </div>
+        <figure class="photo r-169"><img src="img/photo/constance-20.jpg" alt="Constance allongée sur un canapé avec son appareil" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section beige center">
+    <div class="wrap" style="display:grid;gap:24px">
+      <p class="surtitre">Ce que je cherche dans chaque image</p>
+      <p class="mots">Lumineux<i></i><em>précis</em><i></i>chaleureux<i></i><em>intemporel</em></p>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== SERVICES ===================== -->
+<div data-view="services" hidden>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="inner">
+        <p class="surtitre">Services</p>
+        <h1 class="titre">Je t'accompagne pour <em>booster</em><br>ton image de marque</h1>
+        <p class="lead">Tu sais que tu dois publier. Mais la com' est devenue un deuxième métier. Je crée ton contenu photo et vidéo, pour que tu n'aies plus qu'à publier.</p>
+      </div>
+      <div class="benefices" style="margin-top:clamp(48px,6vw,72px)">
+        <div class="benefice reveal"><h3 class="st">Tu gagnes du temps</h3><p>Un tournage, plusieurs semaines de publications prêtes à programmer.</p></div>
+        <div class="benefice reveal"><h3 class="st">Tu ne bloques plus devant la page blanche</h3><p>On définit ensemble tes idées de contenus, pensées pour ta cible.</p></div>
+        <div class="benefice reveal"><h3 class="st">Tu restes 100 % toi</h3><p>Des images fidèles à ton univers, à tes valeurs et à ta façon de parler.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section brun">
+    <div class="wrap split">
+      <figure class="photo r-45 reveal"><img src="img/photo/constance-11.jpg" alt="Constance assise avec son ordinateur portable" loading="lazy"></figure>
+      <div class="text-col reveal">
+        <p class="surtitre">Pour qui</p>
+        <h2 class="t2">Mes services sont faits pour toi <em>si…</em></h2>
+        <ul class="pour-toi">
+          <li>Tu lances ton business et tu as besoin de visuels pour tes réseaux et ton site internet.</li>
+          <li>Tu veux renouveler ton image de marque avec des contenus professionnels qui te ressemblent.</li>
+          <li>Tu lances une nouvelle offre, une collection ou une campagne et tu as besoin de contenu pour la mettre en avant.</li>
+          <li>Tu veux vendre ton produit ou ton service avec des visuels qui donnent envie d'acheter.</li>
+          <li>Tu n'as pas le temps de créer ton contenu toi-même.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="head center"><p class="surtitre">Mes expertises</p><h2 class="t1">Quatre savoir-faire, <em>une</em> interlocutrice</h2><p class="lead">Du premier appel jusqu'à la livraison de tes images, tu échanges avec la même personne.</p></div>
+      <div class="expertises">
+        <article class="expertise reveal"><figure class="photo r-45"><img src="img/photo/g-06.jpg" alt="" loading="lazy"></figure><h3>Photo</h3><p>Des images soignées qui montrent qui tu es, ce que tu fais et comment tu le fais.</p><ul class="puces"><li>Portraits professionnels</li><li>Lifestyle et coulisses</li><li>Produits et savoir-faire</li><li>Ton lieu et ton équipe</li></ul></article>
+        <article class="expertise reveal"><figure class="photo r-45"><img src="img/work/pauwer.jpg" alt="" loading="lazy"></figure><h3>Vidéo</h3><p>La vidéo crée du lien plus vite qu'un texte : tes futurs clients te voient et t'entendent.</p><ul class="puces"><li>Reels et formats courts</li><li>Interviews filmées</li><li>Vidéos de présentation horizontales</li><li>Sous-titres, musique, habillage</li></ul></article>
+        <article class="expertise reveal"><figure class="photo r-45"><img src="img/photo/g-08.jpg" alt="" loading="lazy"></figure><h3>Contenu réseaux</h3><p>Un tournage, plusieurs semaines de publications prêtes à poster.</p><ul class="puces"><li>Idées pensées pour ta cible</li><li>Reels montés, prêts à publier</li><li>Banque de plans pour tes stories</li><li>Photos pour ton feed</li></ul></article>
+        <article class="expertise reveal"><figure class="photo r-45"><img src="img/photo/g-09.jpg" alt="" loading="lazy"></figure><h3>Direction artistique</h3><p>Chaque tournage est préparé pour coller à ton image et à tes objectifs.</p><ul class="puces"><li>Appel découverte et projet</li><li>Univers visuel et moodboard</li><li>Shoot list détaillée</li><li>Tournage, montage, retouche</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section beige">
+    <div class="wrap narrow">
+      <div class="head center"><p class="surtitre">Quelle offre pour toi ?</p><h2 class="t1">Pars de ton <em>besoin</em></h2></div>
+      <div class="besoin">
+        <button type="button" data-target="visibility"><q>Je sais que je devrais publier plus souvent, mais je n'ai ni le temps ni les idées.</q><span class="to">Visibility →</span></button>
+        <button type="button" data-target="levelup"><q>Je lance ou je fais évoluer ma marque, et mes visuels ne sont pas à la hauteur.</q><span class="to">Level Up →</span></button>
+        <button type="button" data-target="spotlight"><q>Mon expertise est mon meilleur argument, mais j'ai du mal à la montrer.</q><span class="to">Spotlight →</span></button>
+        <button type="button" data-target="photographie"><q>J'ai besoin de belles photos pour mon site, LinkedIn ou un lancement.</q><span class="to">Photographie →</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapitre"><div class="wrap inner"><p class="surtitre">Option 1</p><h2 class="t1">Les packs <em>créatifs</em></h2><p class="lead">Des photos et des vidéos pour communiquer pendant plusieurs semaines, voire plusieurs mois.</p></div></section>
+  <section class="section" style="padding-top:clamp(24px,3vw,40px)">
+    <div class="wrap">
+      <article class="formule" id="visibility">
+        <figure class="photo r-45"><img src="img/photo/g-02.jpg" alt="Sachets de protéines sur une table en bois" loading="lazy"></figure>
+        <div class="formule-body">
+          <div><p class="type">Photo · vidéo · demi-journée</p><p class="nom">Visibility</p></div>
+          <p class="promesse">Une demi-journée de tournage pour créer plusieurs semaines de contenus prêts à publier : des reels, des photos et une banque de plans pour tes stories.</p>
+          <div class="infos">
+            <div class="info"><h4>Pour qui</h4><p>Les indépendants, commerçants et petites marques qui veulent être présents régulièrement sur les réseaux, sans y passer leurs soirées.</p></div>
+            <div class="info"><h4>Ce que tu obtiens</h4><p>Un stock de contenus cohérents, prêts à programmer, et une image professionnelle de ton activité.</p></div>
+          </div>
+          <div class="livrables"><h4>Ce qui est inclus</h4><ul><li><b>5</b>vidéos montées d'environ 30 s</li><li><b>20</b>photos retouchées</li><li><b>+</b>une banque de plans pour tes stories (B-rolls)</li></ul></div>
+          <div class="tags"><span class="tag">Échanges pour trouver tes idées</span><span class="tag">Dossier projet sur-mesure</span><span class="tag">Droits digitaux inclus</span></div>
+          <div class="formule-foot"><span class="muted">Livraison sous 10 à 30 jours · paiement en 2 ou 3 fois</span><a class="btn" href="https://calendly.com/studio-constance/30min" target="_blank" rel="noopener">Je réserve mon shooting <span class="fleche">→</span></a></div>
+        </div>
+      </article>
+      <article class="formule reverse" id="levelup">
+        <figure class="photo r-45"><img src="img/photo/g-07.jpg" alt="Outil de joaillier en action" loading="lazy"></figure>
+        <div class="formule-body">
+          <div><p class="type">Photo · vidéo · journée complète</p><p class="nom">Level Up</p></div>
+          <p class="promesse">Une journée complète de tournage pour construire ton image de marque et alimenter tes réseaux pendant plusieurs mois.</p>
+          <div class="infos">
+            <div class="info"><h4>Pour qui</h4><p>Les marques et entreprises qui lancent une activité ou un produit, ou qui font évoluer leur image.</p></div>
+            <div class="info"><h4>Ce que tu obtiens</h4><p>Une identité visuelle forte et reconnaissable, déclinée en photos et en vidéos, pour 2 à 4 mois de communication.</p></div>
+          </div>
+          <div class="livrables"><h4>Ce qui est inclus</h4><ul><li><b>10</b>vidéos montées d'environ 30 s</li><li><b>50</b>photos retouchées</li><li><b>+</b>une banque de plans pour tes stories (B-rolls)</li></ul></div>
+          <div class="tags"><span class="tag">Échanges pour trouver tes idées</span><span class="tag">Dossier projet sur-mesure</span><span class="tag">Droits digitaux inclus</span></div>
+          <div class="formule-foot"><span class="muted">Livraison sous 15 à 30 jours · paiement en 2 ou 3 fois</span><a class="btn" href="https://calendly.com/studio-constance/30min" target="_blank" rel="noopener">Je réserve mon shooting <span class="fleche">→</span></a></div>
+        </div>
+      </article>
+      <p class="center muted" style="margin:8px 0 0">15 % de remise pour un engagement de 3 prestations minimum.</p>
+    </div>
+  </section>
+
+  <section class="chapitre beige"><div class="wrap inner"><p class="surtitre">Option 2</p><h2 class="t1">Les prestations <em>à la carte</em></h2><p class="lead">Des photos ou des vidéos, pour un besoin précis.</p></div></section>
+  <section class="section beige" style="padding-top:clamp(24px,3vw,40px)">
+    <div class="wrap">
+      <article class="formule" id="spotlight">
+        <figure class="photo r-45 video"><video src="img/video/spotlight-maison-proteine.mp4" poster="img/video/spotlight-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Reel face caméra réalisé pour Maison Protéine, en boucle et sans son"></video><figcaption class="badge"><span class="rec"></span>Reel · Maison Protéine</figcaption></figure>
+        <div class="formule-body">
+          <div><p class="type">Vidéo · interview</p><p class="nom">Spotlight</p></div>
+          <p class="promesse">Une interview filmée où tu partages ton expertise, ton parcours et tes offres, déclinée en plusieurs contenus prêts à publier.</p>
+          <div class="infos">
+            <div class="info"><h4>Pour qui</h4><p>Coachs, thérapeutes, professeurs, consultants, formateurs, artisans : tous ceux dont l'expertise est le meilleur argument.</p></div>
+            <div class="info"><h4>Ce que tu obtiens</h4><p>L'un des outils les plus puissants pour développer ton activité : une vraie connexion avec tes futurs clients.</p></div>
+          </div>
+          <div class="livrables" style="background:var(--blanc)"><h4>Ce qui est inclus</h4><ul><li><b>1</b>vidéo longue d'environ 5 min, au format horizontal</li><li><b>4</b>reels montés d'environ 30 s</li><li><b>+</b>sous-titres, éléments graphiques, sound design</li></ul></div>
+          <div class="tags"><span class="tag">Préparation des questions</span><span class="tag">Montage dynamique</span><span class="tag">Photos en option</span></div>
+          <div class="formule-foot"><span class="muted">Livraison sous 10 à 30 jours · paiement en 2 ou 3 fois</span><a class="btn" href="https://calendly.com/studio-constance/30min" target="_blank" rel="noopener">Je réserve mon shooting <span class="fleche">→</span></a></div>
+        </div>
+      </article>
+      <article class="formule reverse" id="photographie">
+        <figure class="photo r-45"><img src="img/photo/g-01.jpg" alt="Portrait d'une femme adossée à un mur blanc" loading="lazy"></figure>
+        <div class="formule-body">
+          <div><p class="type">Photo · sur-mesure</p><p class="nom">Photographie</p></div>
+          <p class="promesse">Une séance photo selon ton besoin : portraits, produits, locaux, coulisses, événement. Des visuels qui donnent tout de suite une image plus professionnelle.</p>
+          <div class="livrables" style="background:var(--blanc)"><h4>Trois formats</h4><div class="ligne"><span>1 heure</span><span>20 photos</span></div><div class="ligne"><span>Demi-journée</span><span>50 photos</span></div><div class="ligne"><span>Journée</span><span>100 photos</span></div><div class="ligne"><span>Autre besoin</span><span>Sur-mesure</span></div></div>
+          <div class="tags"><span class="tag">Séance photo</span><span class="tag">Tri et retouche professionnelle</span><span class="tag">JPG haute définition</span></div>
+          <div class="formule-foot"><span class="muted">Livraison sous 5 à 15 jours</span><a class="btn" href="https://calendly.com/studio-constance/30min" target="_blank" rel="noopener">Je réserve mon shooting <span class="fleche">→</span></a></div>
+        </div>
+      </article>
+      <div style="display:grid;gap:22px;margin-top:24px">
+        <h3 class="st center">Les options, sur toutes les prestations</h3>
+        <div class="options">
+          <div class="option" style="background:var(--blanc)"><strong>Photo supplémentaire</strong><span>Retouchée, à l'unité</span></div>
+          <div class="option" style="background:var(--blanc)"><strong>Lot de 10 photos</strong><span>Retouchées</span></div>
+          <div class="option" style="background:var(--blanc)"><strong>Reel supplémentaire</strong><span>Monté, environ 30 s</span></div>
+          <div class="option" style="background:var(--blanc)"><strong>Autre demande</strong><span>Sur devis</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="head center"><p class="surtitre">En un coup d'œil</p><h2 class="t1">Comparer les <em>formules</em></h2></div>
+      <div class="table-scroll">
+        <table class="compare">
+          <thead><tr><th scope="col">Formule</th><th scope="col">Idéale si tu veux</th><th scope="col">Tournage</th><th scope="col">Livrables</th><th scope="col">Délai</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Visibility</th><td>Publier régulièrement</td><td>Demi-journée</td><td>5 reels · 20 photos · B-rolls</td><td>10 à 30 jours</td></tr>
+            <tr><th scope="row">Level Up</th><td>Construire ton image de marque</td><td>Journée</td><td>10 reels · 50 photos · B-rolls</td><td>15 à 30 jours</td></tr>
+            <tr><th scope="row">Spotlight</th><td>Montrer ton expertise</td><td>Interview</td><td>1 vidéo de 5 min · 4 reels</td><td>10 à 30 jours</td></tr>
+            <tr><th scope="row">Photographie</th><td>Des photos pro, vite</td><td>1 h à 1 journée</td><td>20 à 100 photos</td><td>5 à 15 jours</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section beige">
+    <div class="wrap">
+      <div class="head center"><p class="surtitre">Bon à savoir</p><h2 class="t1">Les modalités, <em>simplement</em></h2><p class="lead">Les tarifs sont présentés lors de l'appel découverte, une fois ton besoin bien compris. Tu reçois ensuite un devis détaillé.</p></div>
+      <ul class="bon narrow" style="margin-inline:auto">
+        <li class="reveal"><strong>Paiement en 2 ou 3 fois</strong><span>Possible sur les formules Visibility, Level Up et Spotlight.</span></li>
+        <li class="reveal"><strong>15 % de remise</strong><span>Pour un engagement de 3 prestations minimum.</span></li>
+        <li class="reveal"><strong>Réservation</strong><span>Un acompte de 30 % confirme la date de tournage.</span></li>
+        <li class="reveal"><strong>Droits d'utilisation digitale inclus</strong><span>Avec mention du studio. Pour un usage publicitaire ou print, un contrat est prévu.</span></li>
+        <li class="reveal"><strong>Délais de livraison</strong><span>5 à 15 jours pour la photo, 10 à 30 jours pour les formules vidéo.</span></li>
+        <li class="reveal"><strong>Frais annexes</strong><span>Déplacement, location de studio, repas et hébergement sont estimés dans le devis.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <div class="head center"><p class="surtitre">Les étapes</p><h2 class="t1">Comment ça <em>se passe</em> ?</h2></div>
+      <ol class="etapes long">
+        <li class="etape reveal"><span class="num">01</span><div><h3 class="st">L'appel découverte</h3><p>On se retrouve en visio pour découvrir ton activité, ta cible, tes objectifs. J'apprends à connaître ton univers et ce que tu veux transmettre. À partir de là, je te prépare des idées de contenus pensées pour toi.</p></div></li>
+        <li class="etape reveal"><span class="num">02</span><div><h3 class="st">L'organisation</h3><p>Je te prépare un dossier créatif sur-mesure : concept, univers visuel, idées de contenus. On structure la session dans les moindres détails : l'ordre des séquences, le timing, l'organisation. Tu sais exactement à quoi t'attendre le jour J.</p></div></li>
+        <li class="etape reveal"><span class="num">03</span><div><h3 class="st">Le shooting</h3><p>Je me déplace avec tout le matériel chez toi, dans tes locaux ou dans un lieu choisi ensemble, pour capturer tes photos et vidéos en conditions réelles. On enchaîne les séquences selon le plan préparé.</p></div></li>
+        <li class="etape reveal"><span class="num">04</span><div><h3 class="st">La post-production et la livraison</h3><p>Je m'occupe du montage, du sous-titrage, de la musique et de la retouche. Tu reçois tes contenus triés et prêts à publier sous 5 à 30 jours. Tu prends le temps de tout regarder et tu me transmets tes ajustements. Le résultat doit te ressembler à 100 %.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section beige">
+    <div class="wrap narrow">
+      <div class="head center"><p class="surtitre">FAQ</p><h2 class="t1">Tes <em>questions</em></h2></div>
+      <div class="faq">
+        <details open><summary>Comment fonctionne le processus de réservation ?</summary><p>Tout commence par un appel découverte de 30 minutes pour parler de ton projet, tes besoins, tes objectifs. Si on travaille ensemble, on fixe une date de tournage. Un acompte de 30 % confirme la réservation.</p></details>
+        <details><summary>Quels sont les délais de livraison ?</summary><p>De 5 à 15 jours pour la photo, de 10 à 30 jours pour les formules vidéo, après le tournage.</p></details>
+        <details><summary>Quels types de reels puis-je créer pour mon business ?</summary><p>On les définit ensemble en amont : présentation de tes services ou de tes produits, coulisses, tendances du moment… Je varie les styles et les rythmes.</p></details>
+        <details><summary>Est-ce que je peux demander des modifications ?</summary><p>Oui. Une fois les contenus reçus, tu prends le temps de les regarder et tu me transmets tes ajustements avant la livraison finale.</p></details>
+        <details><summary>Que se passe-t-il si je n'ai pas d'idées ?</summary><p>Lors de la visio de préparation, je t'aide à définir des idées de contenus adaptées à ton activité, ta cible et tes objectifs.</p></details>
+        <details><summary>Si je ne suis pas à l'aise, dois-je me montrer ?</summary><p>Ce n'est pas obligatoire, mais je le recommande : c'est toi qui incarnes ton business. Ton visage, ta voix, ta personnalité créent la confiance avec ta communauté. Je m'adapte à toi.</p></details>
+        <details><summary>Où te déplaces-tu ?</summary><p>Je suis basée à Versailles et j'interviens à Paris et dans toute l'Île-de-France. Je me déplace aussi ailleurs en France : les frais sont alors intégrés au devis.</p></details>
+        <details><summary>Que comprennent les droits d'utilisation ?</summary><p>Les droits d'utilisation digitale (site, réseaux, newsletter) sont inclus avec mention du studio. Pour une utilisation sans mention, un usage publicitaire ou print, les droits font l'objet d'un contrat.</p></details>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== PORTFOLIO ===================== -->
+<div data-view="portfolio" hidden>
+  <section class="page-hero" style="padding-bottom:clamp(36px,4vw,56px)">
+    <div class="wrap inner">
+      <p class="surtitre">Portfolio</p>
+      <h1 class="titre">Les <em>réalisations</em></h1>
+      <p class="lead">Un aperçu des univers que je crée pour mes clients, et de la diversité des secteurs que j'accompagne.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="filtres" id="filtres" role="group" aria-label="Filtrer par secteur"></div>
+      <p class="compte" id="compte" aria-live="polite"></p>
+      <div class="projets" id="projets"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== CONTACT ===================== -->
+<div data-view="contact" hidden>
+  <section class="page-hero" style="padding-bottom:clamp(40px,5vw,64px)">
+    <div class="wrap inner">
+      <p class="surtitre">Contact</p>
+      <h1 class="titre">Ensemble, boostons<br>et mettons en avant <em>ton business</em></h1>
+      <p class="lead">Réserve directement ton appel découverte, ou décris-moi ton projet en quelques lignes. Je te réponds personnellement.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="wrap contact-grid">
+      <div style="display:grid;gap:28px">
+        <div class="carte-appel">
+          <p class="surtitre" style="color:var(--sur-brun)">Le plus simple</p>
+          <h2 class="t2">Réserve ton appel <em>découverte</em></h2>
+          <p>30 minutes en visio pour faire connaissance, comprendre ton activité et tes objectifs, et voir si ma façon de travailler te correspond. Sans engagement.</p>
+          <div><a class="btn clair" href="https://calendly.com/studio-constance/30min" target="_blank" rel="noopener">Choisir un créneau <span class="fleche">→</span></a></div>
+        </div>
+        <ul class="coords">
+          <li><span class="k">E-mail</span><span class="v"><span id="email">hello@studio-constance.com</span><button class="copier" type="button" id="copier">Copier</button></span></li>
+          <li><span class="k">Instagram</span><a class="v" href="https://www.instagram.com/studio.constance/" target="_blank" rel="noopener">@studio.constance</a></li>
+          <li><span class="k">LinkedIn</span><a class="v" href="https://www.linkedin.com/in/constancemuyllaert/" target="_blank" rel="noopener">Constance Muyllaert</a></li>
+          <li><span class="k">YouTube</span><a class="v" href="https://www.youtube.com/@StudioConstance" target="_blank" rel="noopener">@StudioConstance</a></li>
+          <li><span class="k">Basée à</span><span class="v">Versailles (78)</span></li>
+          <li><span class="k">J'interviens</span><span class="v">Paris · Île-de-France · France</span></li>
+        </ul>
+        <figure class="photo r-169"><img src="img/photo/formules-2.jpg" alt="Écrin de bague ouvert" loading="lazy"></figure>
+      </div>
+      <form class="brief" id="brief" novalidate>
+        <h2 class="st" style="font-size:1.35rem">Parle-moi de ton projet</h2>
+        <div class="row2">
+          <div class="ctl"><label for="f-nom">Nom et prénom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+          <div class="ctl"><label for="f-ent">Entreprise ou marque</label><input id="f-ent" name="entreprise" autocomplete="organization"></div>
+        </div>
+        <div class="row2">
+          <div class="ctl"><label for="f-mail">E-mail</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
+          <div class="ctl"><label for="f-tel">Téléphone</label><input id="f-tel" name="telephone" type="tel" autocomplete="tel"></div>
+        </div>
+        <fieldset class="ctl">
+          <legend>Ce qui t'intéresse</legend>
+          <div class="chips">
+            <label><input type="checkbox" id="c1" value="Visibility"><span>Visibility</span></label>
+            <label><input type="checkbox" id="c2" value="Level Up"><span>Level Up</span></label>
+            <label><input type="checkbox" id="c3" value="Spotlight"><span>Spotlight</span></label>
+            <label><input type="checkbox" id="c4" value="Photographie"><span>Photographie</span></label>
+            <label><input type="checkbox" id="c5" value="Événement"><span>Événement</span></label>
+            <label><input type="checkbox" id="c6" value="Je ne sais pas encore"><span>Je ne sais pas encore</span></label>
+          </div>
+        </fieldset>
+        <div class="row2">
+          <div class="ctl"><label for="f-date">Période souhaitée</label><input id="f-date" placeholder="Ex. : mars 2027"></div>
+          <div class="ctl"><label for="f-lieu">Lieu du tournage</label><input id="f-lieu" placeholder="Ex. : Versailles"></div>
+        </div>
+        <div class="ctl"><label for="f-msg">Ton projet</label><textarea id="f-msg" placeholder="Ton activité, tes objectifs, ce que tu veux montrer…"></textarea></div>
+        <div class="ctl"><label for="f-src">Comment m'as-tu connue ?</label><select id="f-src"><option value="">Choisir</option><option>Instagram</option><option>LinkedIn</option><option>Recommandation</option><option>Recherche Google</option><option>Autre</option></select></div>
+        <div class="actions"><button class="btn" type="submit">Envoyer ma demande <span class="fleche">→</span></button></div>
+        <p class="note">Tes informations servent uniquement à répondre à ta demande. Voir les <a href="#mentions-legales">mentions légales</a>.</p>
+        <div class="ok" id="ok" hidden role="status"><strong>Merci, ton message est bien parti !</strong> Je te réponds très vite.</div><div class="ok" id="ko" hidden role="alert"><strong>Oups, l'envoi n'a pas fonctionné.</strong> Écris-moi directement à hello@studio-constance.com.</div><p hidden aria-hidden="true"><label>Ne pas remplir <input id="f-site" tabindex="-1" autocomplete="off"></label></p>
+      </form>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== MENTIONS ===================== -->
+<div data-view="mentions-legales" hidden>
+  <section class="section">
+    <div class="wrap narrow legal">
+      <h1 class="t1">Mentions <em>légales</em></h1>
+      <h2>Éditeur du site</h2>
+      <p>Le site www.studio-constance.com est édité par Constance Muyllaert, entreprise individuelle, sous le nom Studio Constance. Adresse : 78000 Versailles, France. SIRET : 892 247 248 00016. E-mail : hello@studio-constance.com. TVA non applicable, article 293 B du CGI.</p>
+      <h2>Hébergement</h2>
+      <p>Squarespace Ireland Ltd., Le Shipyard, 1 Hanover Quay, Dublin 2, D02 Y97, Irlande. À mettre à jour si l'hébergeur change.</p>
+      <h2>Propriété intellectuelle</h2>
+      <p>L'ensemble du contenu de ce site (structure, textes, photographies, vidéos, logos, graphismes) est la propriété exclusive de Constance Muyllaert / Studio Constance, sauf mention contraire. Toute reproduction sans autorisation écrite préalable est interdite.</p>
+      <h2>Politique de confidentialité</h2>
+      <h3>Données collectées</h3><p>Uniquement celles transmises via le formulaire : nom et prénom, e-mail, téléphone et contenu du message.</p>
+      <h3>Finalité</h3><p>Répondre aux demandes, établir des devis, gérer la relation client et réaliser les prestations.</p>
+      <h3>Conservation</h3><p>1 an maximum après le dernier contact ou la fin de la relation commerciale, sauf obligation légale.</p>
+      <h3>Tes droits</h3><p>Accès, rectification, effacement, limitation ou opposition : écris à hello@studio-constance.com.</p>
+      <h3>Cookies</h3><p>Aucun cookie publicitaire ni outil de suivi comportemental. Seuls les cookies techniques nécessaires au site peuvent être déposés.</p>
+    </div>
+  </section>
+</div>
+
+<section class="section brun cta" id="cta">
+  <div class="wrap inner">
+    <p class="surtitre">Ton projet</p>
+    <h2 class="titre" style="max-width:16ch">Envie de donner à ton business l'impact qu'il <em>mérite</em> ?</h2>
+    <p class="lead">Réserve ton appel découverte pour parler de tes besoins et de ce qu'on peut créer ensemble.</p>
+    <div class="actions"><a class="btn clair" href="https://calendly.com/studio-constance/30min" target="_blank" rel="noopener">Je réserve mon appel <span class="fleche">→</span></a><a class="btn clair-ghost" href="#contact">Écrire au studio</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-top">
+    <div>
+      <a class="logo" href="#accueil" aria-label="Studio Constance"><svg viewBox="0 0 789.4 123.4" aria-hidden="true"><use href="#sc-nom"/></svg></a>
+      <p>Photographie et vidéo pour les marques et les entreprises. Basée à Versailles, j'interviens à Paris, en Île-de-France et partout en France.</p>
+      <a class="btn clair" href="https://calendly.com/studio-constance/30min" target="_blank" rel="noopener" style="color:var(--encre)">Réserver un appel</a>
+    </div>
+    <div><h4>Navigation</h4><ul><li><a href="#accueil">Accueil</a></li><li><a href="#a-propos">À propos</a></li><li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h4>Services</h4><ul><li><button class="lien-plat" type="button" data-go="services" data-target="visibility">Visibility</button></li><li><button class="lien-plat" type="button" data-go="services" data-target="levelup">Level Up</button></li><li><button class="lien-plat" type="button" data-go="services" data-target="spotlight">Spotlight</button></li><li><button class="lien-plat" type="button" data-go="services" data-target="photographie">Photographie</button></li></ul></div>
+    <div><h4>Me suivre</h4><ul><li><a href="https://www.instagram.com/studio.constance/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@StudioConstance" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.linkedin.com/in/constancemuyllaert/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="footer-bas"><div class="wrap"><span>© 2026 Studio Constance · Tous droits réservés</span><span><a href="#mentions-legales">Mentions légales et confidentialité</a> · CGV</span></div></div>
+</footer>
+
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+  var VIEWS = ['accueil', 'a-propos', 'services', 'portfolio', 'contact', 'mentions-legales'];
+  var views = document.querySelectorAll('[data-view]');
+  var menu = document.getElementById('mobile-menu'), burger = document.getElementById('burger');
+  var header = document.getElementById('header');
+  var pending = null;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- Apparitions et compteurs ---- */
+  var io = ('IntersectionObserver' in window) && !reduce ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var el = e.target; io.unobserve(el);
+      if (el.classList.contains('reveal')) el.classList.remove('attend');
+      if (el.hasAttribute('data-count')) countUp(el);
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' }) : null;
+
+  function countUp(el) {
+    var to = +el.getAttribute('data-count'), from = +(el.getAttribute('data-from') || 0);
+    var dur = 1800, t0 = null;
+    function step(t) {
+      if (!t0) t0 = t;
+      var p = Math.min(1, (t - t0) / dur), k = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(from + (to - from) * k);
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  function arm(root) {
+    if (!io) return;
+    var vh = window.innerHeight;
+    root.querySelectorAll('.reveal').forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top > vh * 0.92) { el.classList.add('attend'); io.observe(el); }
+    });
+    root.querySelectorAll('[data-count]').forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      el.textContent = el.getAttribute('data-from') || '0';
+      if (r.top < vh && r.bottom > 0) countUp(el); else io.observe(el);
+    });
+    setTimeout(function () { root.querySelectorAll('.reveal.attend').forEach(function (el) { el.classList.remove('attend'); }); }, 6000);
+  }
+
+  /* ---- Navigation par pages ---- */
+  function show(name) {
+    if (VIEWS.indexOf(name) < 0) name = 'accueil';
+    var current;
+    views.forEach(function (v) { var on = v.getAttribute('data-view') === name; v.hidden = !on; if (on) current = v; });
+    document.querySelectorAll('[data-nav]').forEach(function (a) { if (a.getAttribute('data-nav') === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    document.getElementById('cta').hidden = name === 'mentions-legales' || name === 'contact';
+    menu.hidden = true; burger.setAttribute('aria-expanded', 'false'); burger.textContent = 'Menu';
+    var t = pending && document.getElementById(pending); pending = null;
+    if (t) requestAnimationFrame(function () { t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    else window.scrollTo(0, 0);
+    requestAnimationFrame(function () { arm(current); });
+  }
+  window.addEventListener('hashchange', function () { show(location.hash.slice(1)); });
+
+  burger.addEventListener('click', function () { var o = menu.hidden; menu.hidden = !o; burger.setAttribute('aria-expanded', String(o)); burger.textContent = o ? 'Fermer' : 'Menu'; });
+  window.addEventListener('scroll', function () { header.classList.toggle('scrolled', window.scrollY > 8); }, { passive: true });
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-target]'); if (!b) return;
+    var go = b.getAttribute('data-go'), id = b.getAttribute('data-target');
+    if (go && location.hash.slice(1) !== go) { pending = id; location.hash = go; }
+    else { var t = document.getElementById(id); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+
+  /* ---- Carrousel ---- */
+  document.querySelectorAll('[data-scroll]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var tr = document.getElementById(b.getAttribute('data-scroll'));
+      var card = tr.firstElementChild; var w = card ? card.getBoundingClientRect().width + 18 : 300;
+      tr.scrollBy({ left: w * +b.getAttribute('data-dir'), behavior: 'smooth' });
+    });
+  });
+
+  /* ---- Avis ---- */
+  var slides = document.querySelectorAll('.avis-slide'), dots = document.getElementById('avis-dots'), cur = 0, timer;
+  slides.forEach(function (s, i) {
+    var d = document.createElement('button'); d.className = 'dot'; d.type = 'button'; d.setAttribute('aria-label', 'Avis ' + (i + 1));
+    d.addEventListener('click', function () { go(i, true); }); dots.appendChild(d);
+  });
+  function go(i, user) {
+    cur = (i + slides.length) % slides.length;
+    slides.forEach(function (s, j) { s.classList.toggle('on', j === cur); });
+    dots.querySelectorAll('.dot').forEach(function (d, j) { d.setAttribute('aria-current', String(j === cur)); });
+    if (user) restart();
+  }
+  function restart() { clearInterval(timer); if (!reduce) timer = setInterval(function () { go(cur + 1); }, 7000); }
+  document.getElementById('avis-prev').addEventListener('click', function () { go(cur - 1, true); });
+  document.getElementById('avis-next').addEventListener('click', function () { go(cur + 1, true); });
+  go(0); restart();
+
+  /* ---- Portfolio ---- */
+  var BASE = 'https://www.studio-constance.com/';
+  var P = [
+    ['Maison Salmon', 'Campagne Saint-Valentin', 'joaillerie', 'salmon-saint-valentin', 1],
+    ['Manon Côtes de Provence', 'Saison 2025', 'vin', 'manon-cotes-de-provence-2025', 1],
+    ['House of Peau', 'Institut, 2026', 'beaute', 'house-of-peau-2026', 0],
+    ['Maison Salmon', 'Fabrication de la bague Irisa', 'joaillerie', 'maison-salmon-fabrication-bague-irisa', 1],
+    ['Brigitte Bardot', 'Cuvées, 2025', 'vin', 'brigitte-bardot-2025', 1],
+    ['Gotham Sports Club', 'Salle de sport', 'sport', 'gotham', 1],
+    ['Le Hameau de Céline', 'Gîtes', 'lieux', 'le-hameau-de-celine-2', 1],
+    ['Maison Salmon', 'Noël', 'joaillerie', 'maison-salmon-noel', 1],
+    ['Lecos Yoga', 'Lancement, 2025', 'sport', 'fanny-yoga-2025', 1],
+    ['Jod Cosmetics', 'Produits et portraits', 'beaute', 'jod', 1],
+    ['Pauwer', 'Studio en ligne', 'sport', 'pauwer', 1],
+    ['Atelier Dewitte', 'Portrait professionnel', 'marques', 'atelier-dewitte', 1],
+    ['Prolonger l’été', '2026', 'vin', 'prolonger-lete-2026', 0],
+    ['Dipper House', 'Thoiry', 'lieux', 'dipperhousethoiry', 1],
+    ['Fujifilm', 'X-E5', 'marques', 'fujifilmx-e5', 1],
+    ['Emixia Tattoo', 'Salon de tatouage', 'beaute', 'emixia', 0],
+    ['Maison Salmon', 'Showroom', 'joaillerie', 'salmon', 1],
+    ['Ibis Styles', 'Montauban', 'lieux', 'ibis-montauban', 1],
+    ['Manon Côtes de Provence', 'Saison 2024', 'vin', 'manon-2024', 0],
+    ['Melen', 'Marque', 'marques', 'melen', 1],
+    ['Dar Mimi', 'Maison d’hôtes', 'lieux', 'darmimi', 0],
+    ['Yogibily', 'Yoga', 'sport', 'yogily', 0],
+    ['Cluse', 'Montres et bijoux', 'joaillerie', 'cluse-1', 1],
+    ['House of Peau', 'Soins', 'beaute', 'house-of-peau', 1],
+    ['Brigitte Bardot', 'Lifestyle', 'vin', 'brigitte-bardot', 0],
+    ['Lecos Yoga', 'Portraits', 'sport', 'fanny-yoga', 0],
+    ['Louis Vuitton', 'Café Maxime Frédéric', 'luxe', 'louis-vuitton', 0],
+    ['Cheval Blanc', 'En agence', 'luxe', 'limbar', 1],
+    ['Piaget', 'En agence', 'luxe', 'piaget', 1],
+    ['Aperol Spritz', 'Événement', 'luxe', 'aperol', 1],
+    ['Manon Côtes de Provence', 'Saison 2023', 'vin', 'manon-2023', 1]
+  ];
+  var NOIMG = { 'atelier-dewitte': 1, 'ibis-montauban': 1, 'piaget': 1 };
+  var CATS = [['tous', 'Tous'], ['joaillerie', 'Joaillerie'], ['vin', 'Vin'], ['beaute', 'Beauté'], ['sport', 'Sport & yoga'], ['lieux', 'Gîtes & hôtels'], ['luxe', 'Luxe'], ['marques', 'Marques & artisans']];
+  var LAB = {}; CATS.forEach(function (c) { LAB[c[0]] = c[1]; });
+  var grid = document.getElementById('projets'), fil = document.getElementById('filtres'), compte = document.getElementById('compte');
+  P.forEach(function (p) {
+    var a = document.createElement('a'); a.className = 'projet zoom reveal'; a.href = BASE + p[3]; a.target = '_blank'; a.rel = 'noopener'; a.dataset.cat = p[2];
+    var fig = document.createElement('figure'); fig.className = 'photo';
+    if (NOIMG[p[3]]) { fig.classList.add('vide'); fig.textContent = p[0]; }
+    else { var im = document.createElement('img'); im.src = 'img/work/' + p[3] + '.jpg'; im.alt = p[0] + ', ' + p[1]; im.loading = 'lazy'; fig.appendChild(im); }
+    var meta = document.createElement('div'); meta.className = 'meta';
+    var n = document.createElement('span'); n.className = 'nom'; n.textContent = p[0];
+    var c = document.createElement('span'); c.className = 'cat'; c.textContent = p[4] ? 'Photo · Vidéo' : 'Photo';
+    meta.appendChild(n); meta.appendChild(c);
+    var s = document.createElement('span'); s.className = 'sous'; s.textContent = p[1] + ' · ' + LAB[p[2]];
+    a.appendChild(fig); a.appendChild(meta); a.appendChild(s); grid.appendChild(a);
+  });
+  function filtre(cat) {
+    var k = 0;
+    grid.querySelectorAll('.projet').forEach(function (el) { var on = cat === 'tous' || el.dataset.cat === cat; el.hidden = !on; if (on) { k++; el.classList.remove('attend'); } });
+    compte.textContent = k + (k > 1 ? ' projets' : ' projet');
+    fil.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.cat === cat)); });
+  }
+  CATS.forEach(function (c) { var b = document.createElement('button'); b.type = 'button'; b.className = 'filtre'; b.dataset.cat = c[0]; b.textContent = c[1]; b.addEventListener('click', function () { filtre(c[0]); }); fil.appendChild(b); });
+  filtre('tous');
+
+  /* ---- Contact ---- */
+  var cp = document.getElementById('copier'), em = document.getElementById('email');
+  cp.addEventListener('click', function () {
+    function done(m) { cp.textContent = m; setTimeout(function () { cp.textContent = 'Copier'; }, 1800); }
+    function sel() { var r = document.createRange(); r.selectNodeContents(em); var s = getSelection(); s.removeAllRanges(); s.addRange(r); done('Sélectionné'); }
+    try { navigator.clipboard.writeText(em.textContent.trim()).then(function () { done('Copié'); }, sel); } catch (e) { sel(); }
+  });
+  document.getElementById('brief').addEventListener('submit', function (e) {
+    e.preventDefault(); var bad = null;
+    ['f-nom', 'f-mail'].forEach(function (id) { var el = document.getElementById(id); if (!el.value.trim() || !el.checkValidity()) { bad = bad || el; el.setAttribute('aria-invalid', 'true'); } else el.removeAttribute('aria-invalid'); });
+    if (bad) { bad.focus(); return; }
+    var val = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+    var fd = new FormData();
+    fd.append('nom', val('f-nom')); fd.append('entreprise', val('f-ent')); fd.append('email', val('f-mail'));
+    fd.append('telephone', val('f-tel')); fd.append('periode', val('f-date')); fd.append('lieu', val('f-lieu'));
+    fd.append('message', val('f-msg')); fd.append('source', val('f-src')); fd.append('site', val('f-site'));
+    fd.append('offres', Array.prototype.map.call(document.querySelectorAll('.chips input:checked'), function (c) { return c.value; }).join(', '));
+    var btn = this.querySelector('button[type=submit]'); btn.disabled = true;
+    var okBox = document.getElementById('ok'), koBox = document.getElementById('ko'); okBox.hidden = true; koBox.hidden = true;
+    var form = this;
+    fetch('contact.php', { method: 'POST', body: fd }).then(function (r) { return r.json(); }).then(function (j) {
+      if (j && j.ok) { okBox.hidden = false; form.reset(); } else { koBox.hidden = false; }
+    }).catch(function () { koBox.hidden = false; }).then(function () { btn.disabled = false; });
+  });
+
+  /* ---- Vidéos : pause si l'utilisateur préfère moins d'animations ---- */
+  document.querySelectorAll('video[autoplay]').forEach(function (v) {
+    v.muted = true;
+    if (reduce) { v.removeAttribute('autoplay'); v.pause(); }
+    else { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }
+  });
+
+  show(location.hash.slice(1));
+})();
+</script>
+
+</body>
+</html>

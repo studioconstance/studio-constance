@@ -1,12 +1,25 @@
 # Studio Constance
 Options -Indexes
 DirectoryIndex index.html
+
+# Une seule adresse : https://www.studio-constance.com (évite le contenu en double pour Google)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^studio-constance\.com$ [NC]
+  RewriteRule ^ https://www.studio-constance.com%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType text/plain .txt
+  AddCharset utf-8 .txt .html .css .xml
+</IfModule>
 <IfModule mod_expires.c>
   ExpiresActive On
   ExpiresByType image/jpeg "access plus 1 month"
   ExpiresByType image/png "access plus 1 month"
   ExpiresByType video/mp4 "access plus 1 month"
+  ExpiresByType text/css "access plus 1 month"
 </IfModule>
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/css application/javascript
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/plain application/xml
 </IfModule>
